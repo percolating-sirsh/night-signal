@@ -8,6 +8,7 @@
   "fault line: 1 files of the module observatory were edited in place in the shared folder and never put: tests/observatory/__init__.py. Nobody holds it.",
   "fault line: 23 files of the module project were edited in place in the shared folder and never put: .gitignore, .p8/config.json, .p8/contracts/design/README.md and 20 more. Nobody holds it.",
   "fault line: the card archive is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card console is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card observatory is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -16,6 +17,7 @@
  },
  "open_unheld": [
   "archive",
+  "console",
   "observatory"
  ],
  "processors": 10,
@@ -27,6 +29,6 @@
   "subject": null
  },
  "working": [],
- "written": 1797112047.3,
+ "written": 1797112047.6,
  "written_at": "2026-12-12 21:47:27 UTC"
 }
