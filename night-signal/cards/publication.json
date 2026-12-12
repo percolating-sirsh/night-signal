@@ -3,7 +3,7 @@
  "id": "publication",
  "module": "project",
  "owner": "pulsar",
- "status": "doing",
+ "status": "done",
  "surface": [
   "project"
  ],

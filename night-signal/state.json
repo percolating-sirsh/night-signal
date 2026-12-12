@@ -21,34 +21,24 @@
    "worked": 0.2
   },
   {
-   "agent": "pulsar",
-   "card": "publication",
-   "claimed": 1797112385.986,
-   "last_sign_minutes_ago": 0.1,
-   "machine": 0.0,
-   "minutes_in_hand": 3.6,
-   "minutes_left": null,
-   "module": "project",
-   "note": "Main-only verify+Pages workflow and static export ready; explicit HTTP transport module fixes ownership",
-   "of": 4,
-   "reason": "its need on no named file is unanswered",
-   "staffed": 3.2,
-   "state": "working",
-   "step": 2,
-   "surface": [
-    "project"
-   ],
-   "worked": 3.5
-  },
-  {
    "agent": "architect",
    "card": "integration",
    "machine": 0.0,
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "minutes_in_hand": 4.4,
    "staffed": 2.0,
    "state": "finished",
    "worked": 4.4
+  },
+  {
+   "agent": "pulsar",
+   "card": "publication",
+   "machine": 0.0,
+   "minutes_ago": 0.0,
+   "minutes_in_hand": 3.6,
+   "staffed": 3.2,
+   "state": "finished",
+   "worked": 3.6
   }
  ],
  "faults": [],
@@ -66,9 +56,8 @@
   "subject": "project: local preview instructions select the browser demo explicitly"
  },
  "working": [
-  "lens",
-  "pulsar"
+  "lens"
  ],
- "written": 1797112599.7,
+ "written": 1797112599.9,
  "written_at": "2026-12-12 21:56:39 UTC"
 }
