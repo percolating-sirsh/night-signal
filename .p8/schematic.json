@@ -124,6 +124,17 @@
       "surface": [
         "console"
       ]
+    },
+    {
+      "id": "founding",
+      "module": "project",
+      "title": "Night Signal has explicit contracts and an observatory visual language",
+      "surface": [
+        "project",
+        "contracts",
+        "app"
+      ],
+      "accept": "Typed interfaces, fakes, design mockup and ownership map define the approved Night Signal concept"
     }
   ]
 }
