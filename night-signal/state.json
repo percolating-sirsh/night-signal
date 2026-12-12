@@ -4,7 +4,7 @@
    "agent": "architect",
    "card": "join-observatory",
    "machine": 0.0,
-   "minutes_ago": 0.0,
+   "minutes_ago": 1.1,
    "minutes_in_hand": 0.6,
    "staffed": 0.7,
    "state": "finished",
@@ -14,7 +14,7 @@
    "agent": "lens",
    "card": "console-polish",
    "machine": 0.0,
-   "minutes_ago": 0.9,
+   "minutes_ago": 1.9,
    "minutes_in_hand": 3.4,
    "staffed": 0.4,
    "state": "finished",
@@ -24,7 +24,7 @@
    "agent": "pulsar",
    "card": "confidence-units",
    "machine": 0.0,
-   "minutes_ago": 1.2,
+   "minutes_ago": 2.2,
    "minutes_in_hand": 0.7,
    "staffed": 0.3,
    "state": "finished",
@@ -32,22 +32,25 @@
   }
  ],
  "faults": [
-  "fault line: 2 needs on no named file, in no module, unclaimed for 12 minutes, past the 10 of flow.card_minutes. Asked by lens, pulsar."
+  "fault line: the card handoff is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: 2 needs on no named file, in no module, unclaimed for 13 minutes, past the 10 of flow.card_minutes. Asked by lens, pulsar."
  ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 12.1
+  "oldest_minutes": 13.1
  },
- "open_unheld": [],
+ "open_unheld": [
+  "handoff"
+ ],
  "processors": 10,
  "project": "night-signal",
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "9e50cad8af8f10e5e9ab854b215bc9816e4c9c96",
-  "subject": "app: real telemetry crosses HTTP with confidence expressed as a percentage"
+  "commit": "b566fb6c8d7b567d5a28770b23241f22c37b0086",
+  "subject": "card: Operators can use the controls and distinguish local and public data storage"
  },
  "working": [],
- "written": 1797112847.4,
- "written_at": "2026-12-12 22:00:47 UTC"
+ "written": 1797112911.0,
+ "written_at": "2026-12-12 22:01:51 UTC"
 }
