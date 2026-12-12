@@ -26,7 +26,7 @@ python3 -B -m pytest -q tests
 python3 -m scripts.build_site
 ```
 
-The static preview is generated in `dist/`. Serve it with `python3 -m http.server 8753 --directory dist` to exercise the browser-only experience. Main-only GitHub Actions verifies the full application, builds the preview, and deploys it to Pages; no tests run on pull requests.
+The static preview is generated in `dist/`. Serve it with `python3 -m http.server 8753 --directory dist` and open http://127.0.0.1:8753/?demo=1 to exercise the browser-only experience. Main-only GitHub Actions verifies the full application, builds the preview, and deploys it to Pages; no tests run on pull requests.
 
 ## Built with p8
 
