@@ -75,8 +75,7 @@
       "prefix": "ACC",
       "table": null,
       "homes": [
-        "tests/acceptance",
-        "night_signal/server"
+        "tests/acceptance"
       ],
       "files": [
         "night_signal/__init__.py",
@@ -102,6 +101,18 @@
         "requirements.txt",
         "pyproject.toml"
       ]
+    },
+    {
+      "id": "server",
+      "name": "HTTP transport",
+      "layer": "composition",
+      "tier": null,
+      "prefix": "SRV",
+      "table": null,
+      "homes": [
+        "night_signal/server"
+      ],
+      "files": []
     }
   ],
   "arrows": [
@@ -116,6 +127,22 @@
     [
       "app",
       "console"
+    ],
+    [
+      "server",
+      "observatory"
+    ],
+    [
+      "server",
+      "archive"
+    ],
+    [
+      "server",
+      "console"
+    ],
+    [
+      "app",
+      "server"
     ]
   ],
   "cards": [

@@ -5,3 +5,4 @@ __pycache__/
 .p8/site/
 .data/
 .venv/
+dist/
