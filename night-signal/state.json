@@ -1,14 +1,9 @@
 {
  "agents": [],
  "faults": [
-  "fault line: 2 files of the module app were edited in place in the shared folder and never put: night_signal/__init__.py, night_signal/app.py. Nobody holds it.",
-  "fault line: 1 files of the module archive were edited in place in the shared folder and never put: tests/archive/__init__.py. Nobody holds it.",
-  "fault line: 1 files of the module console were edited in place in the shared folder and never put: tests/console/__init__.py. Nobody holds it.",
-  "fault line: 12 files of the module contracts were edited in place in the shared folder and never put: fakes/__init__.py, night_signal/archive/__init__.py, night_signal/archive/interface.py and 9 more. Nobody holds it.",
-  "fault line: 1 files of the module observatory were edited in place in the shared folder and never put: tests/observatory/__init__.py. Nobody holds it.",
-  "fault line: 23 files of the module project were edited in place in the shared folder and never put: .gitignore, .p8/config.json, .p8/contracts/design/README.md and 20 more. Nobody holds it.",
   "fault line: the card archive is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card console is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card founding is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card observatory is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -18,6 +13,7 @@
  "open_unheld": [
   "archive",
   "console",
+  "founding",
   "observatory"
  ],
  "processors": 10,
@@ -25,10 +21,10 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": null,
-  "subject": null
+  "commit": "bfaecdab5328911efd0ea9329a283d1cad1eaa8f",
+  "subject": "card: Night Signal has explicit contracts and an observatory visual language"
  },
  "working": [],
- "written": 1797112047.6,
- "written_at": "2026-12-12 21:47:27 UTC"
+ "written": 1797112074.0,
+ "written_at": "2026-12-12 21:47:54 UTC"
 }

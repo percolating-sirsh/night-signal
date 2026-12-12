@@ -1,0 +1,13 @@
+{
+ "accept": "Typed interfaces, fakes, design mockup and ownership map define the approved Night Signal concept",
+ "id": "founding",
+ "module": "project",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "project",
+  "contracts",
+  "app"
+ ],
+ "title": "Night Signal has explicit contracts and an observatory visual language"
+}
