@@ -24,7 +24,7 @@
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
-   "last_sign_minutes_ago": 3.8,
+   "last_sign_minutes_ago": 3.9,
    "machine": 0.0,
    "minutes_in_hand": 4.2,
    "minutes_left": null,
@@ -84,6 +84,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112371.8,
- "written_at": "2026-12-12 21:52:51 UTC"
+ "written": 1797112374.2,
+ "written_at": "2026-12-12 21:52:54 UTC"
 }
