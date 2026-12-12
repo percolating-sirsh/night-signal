@@ -198,6 +198,15 @@
         "project"
       ],
       "accept": "Main CI passes, run instructions work, and public Pages preview distinguishes browser storage from backend persistence"
+    },
+    {
+      "id": "console-polish",
+      "module": "console",
+      "title": "The atlas and investigation workflow remain legible and reliable on desktop and mobile",
+      "surface": [
+        "console"
+      ],
+      "accept": "Browser checks show no overflow or errors; tuning, target selection, pause, persistence and archive edits work; visual review improvements are applied"
     }
   ]
 }
