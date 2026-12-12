@@ -21,26 +21,6 @@
    "worked": 3.0
   },
   {
-   "agent": "pulsar",
-   "card": "observatory",
-   "claimed": 1797112179.468,
-   "last_sign_minutes_ago": 0.2,
-   "machine": 0.0,
-   "minutes_in_hand": 2.1,
-   "minutes_left": null,
-   "module": "observatory",
-   "note": "Tuning and transient acceptance seen; committing repeatable receiver",
-   "of": 4,
-   "reason": null,
-   "staffed": 2.2,
-   "state": "working",
-   "step": 3,
-   "surface": [
-    "observatory"
-   ],
-   "worked": 2.1
-  },
-  {
    "agent": "architect",
    "card": "founding",
    "machine": 0.0,
@@ -49,6 +29,16 @@
    "staffed": 0.4,
    "state": "finished",
    "worked": 3.1
+  },
+  {
+   "agent": "pulsar",
+   "card": "observatory",
+   "machine": 0.0,
+   "minutes_ago": 0.0,
+   "minutes_in_hand": 2.1,
+   "staffed": 2.2,
+   "state": "finished",
+   "worked": 2.1
   }
  ],
  "faults": [
@@ -74,9 +64,8 @@
   "subject": "observatory: receiver settings reveal repeatable synthetic signatures"
  },
  "working": [
-  "lens",
-  "pulsar"
+  "lens"
  ],
- "written": 1797112304.2,
+ "written": 1797112304.4,
  "written_at": "2026-12-12 21:51:44 UTC"
 }

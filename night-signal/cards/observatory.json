@@ -2,7 +2,7 @@
  "id": "observatory",
  "module": "observatory",
  "owner": "pulsar",
- "status": "doing",
+ "status": "done",
  "surface": [
   "observatory"
  ],
