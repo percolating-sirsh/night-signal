@@ -4,9 +4,9 @@
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
-   "last_sign_minutes_ago": 0.6,
+   "last_sign_minutes_ago": 0.8,
    "machine": 0.0,
-   "minutes_in_hand": 1.0,
+   "minutes_in_hand": 1.1,
    "minutes_left": null,
    "module": "console",
    "note": "Building the atlas and instrument layout against the agreed API",
@@ -18,15 +18,15 @@
    "surface": [
     "console"
    ],
-   "worked": 1.0
+   "worked": 1.1
   },
   {
    "agent": "architect",
    "card": "founding",
    "claimed": 1797112099.331,
-   "last_sign_minutes_ago": 1.3,
+   "last_sign_minutes_ago": 1.5,
    "machine": 0.0,
-   "minutes_in_hand": 1.3,
+   "minutes_in_hand": 1.5,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -40,27 +40,27 @@
     "contracts",
     "app"
    ],
-   "worked": 1.3
+   "worked": 1.5
   },
   {
    "agent": "pulsar",
    "card": "observatory",
    "claimed": 1797112179.468,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "observatory",
-   "note": null,
-   "of": null,
+   "note": "Planning deterministic signal synthesis against forthcoming interface; no shared source edits",
+   "of": 4,
    "reason": null,
    "staffed": 2.2,
    "state": "working",
-   "step": null,
+   "step": 1,
    "surface": [
     "observatory"
    ],
-   "worked": 0.0
+   "worked": 0.2
   }
  ],
  "faults": [
@@ -68,24 +68,25 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 1.0
+  "oldest_minutes": 1.1
  },
  "open_unheld": [
-  "archive"
+  "archive",
+  "integration"
  ],
  "processors": 10,
  "project": "night-signal",
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "bfaecdab5328911efd0ea9329a283d1cad1eaa8f",
-  "subject": "card: Night Signal has explicit contracts and an observatory visual language"
+  "commit": "43a732261c09832eb81d84ca770c9b2dcd237a37",
+  "subject": "card: The console observes a running simulation and persists investigations through HTTP"
  },
  "working": [
   "architect",
   "lens",
   "pulsar"
  ],
- "written": 1797112179.5,
- "written_at": "2026-12-12 21:49:39 UTC"
+ "written": 1797112189.5,
+ "written_at": "2026-12-12 21:49:49 UTC"
 }
