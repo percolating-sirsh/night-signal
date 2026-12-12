@@ -4,9 +4,9 @@
    "agent": "lens",
    "card": "console-polish",
    "claimed": 1797112589.441,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": -0.0,
    "machine": 0.0,
-   "minutes_in_hand": 3.3,
+   "minutes_in_hand": 3.4,
    "minutes_left": null,
    "module": "console",
    "note": "Legibility, mobile layout and capture consistency improved; final visual check underway",
@@ -18,13 +18,13 @@
    "surface": [
     "console"
    ],
-   "worked": 3.3
+   "worked": 3.4
   },
   {
    "agent": "architect",
    "card": "integration",
    "machine": 0.0,
-   "minutes_ago": 3.6,
+   "minutes_ago": 3.7,
    "minutes_in_hand": 4.4,
    "staffed": 2.0,
    "state": "finished",
@@ -34,7 +34,7 @@
    "agent": "pulsar",
    "card": "confidence-units",
    "machine": 0.0,
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "minutes_in_hand": 0.7,
    "staffed": 0.3,
    "state": "finished",
@@ -47,7 +47,7 @@
  ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 11.1
+  "oldest_minutes": 11.2
  },
  "open_unheld": [
   "join-observatory"
@@ -57,12 +57,12 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "e7e86072218a266ee0c1e58a9c1369948e7f6e5d",
-  "subject": "observatory: confidence uses percentage units across the contract and console"
+  "commit": "f179e316cc834c70d42602d42704f7f61470d5af",
+  "subject": "console: the instrument remains legible and captured observations keep their original signal"
  },
  "working": [
   "lens"
  ],
- "written": 1797112788.5,
- "written_at": "2026-12-12 21:59:48 UTC"
+ "written": 1797112793.5,
+ "written_at": "2026-12-12 21:59:53 UTC"
 }
