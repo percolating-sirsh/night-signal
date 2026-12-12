@@ -1,12 +1,32 @@
 {
  "agents": [
   {
-   "agent": "architect",
-   "card": "founding",
-   "claimed": 1797112099.331,
+   "agent": "lens",
+   "card": "console",
+   "claimed": 1797112122.076,
    "last_sign_minutes_ago": -0.0,
    "machine": 0.0,
    "minutes_in_hand": -0.0,
+   "minutes_left": null,
+   "module": "console",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "staffed": 1.2,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "console"
+   ],
+   "worked": -0.0
+  },
+  {
+   "agent": "architect",
+   "card": "founding",
+   "claimed": 1797112099.331,
+   "last_sign_minutes_ago": 0.4,
+   "machine": 0.0,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -20,12 +40,11 @@
     "contracts",
     "app"
    ],
-   "worked": -0.0
+   "worked": 0.4
   }
  ],
  "faults": [
   "fault line: the card archive is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card console is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card observatory is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -34,7 +53,6 @@
  },
  "open_unheld": [
   "archive",
-  "console",
   "observatory"
  ],
  "processors": 10,
@@ -46,8 +64,9 @@
   "subject": "card: Night Signal has explicit contracts and an observatory visual language"
  },
  "working": [
-  "architect"
+  "architect",
+  "lens"
  ],
- "written": 1797112099.3,
- "written_at": "2026-12-12 21:48:19 UTC"
+ "written": 1797112122.1,
+ "written_at": "2026-12-12 21:48:42 UTC"
 }
