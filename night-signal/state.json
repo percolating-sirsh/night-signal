@@ -4,9 +4,9 @@
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
-   "last_sign_minutes_ago": 0.4,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 5.5,
+   "minutes_in_hand": 5.8,
    "minutes_left": null,
    "module": "console",
    "note": "Building the atlas and instrument layout against the agreed API",
@@ -18,35 +18,35 @@
    "surface": [
     "console"
    ],
-   "worked": 5.5
+   "worked": 5.8
   },
   {
    "agent": "architect",
    "card": "integration",
    "claimed": 1797112308.581,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 2.3,
+   "minutes_in_hand": 2.7,
    "minutes_left": null,
    "module": "app",
-   "note": null,
-   "of": null,
+   "note": "HTTP roundtrip and validation proved; waiting on schematic arrow correction before clean-copy commit",
+   "of": 4,
    "reason": "its need on .p8/schematic.json is unanswered",
    "staffed": 2.0,
    "state": "working",
-   "step": null,
+   "step": 3,
    "surface": [
     "app"
    ],
-   "worked": 2.3
+   "worked": 2.7
   },
   {
    "agent": "pulsar",
    "card": "publication",
    "claimed": 1797112385.986,
-   "last_sign_minutes_ago": 1.0,
+   "last_sign_minutes_ago": 1.4,
    "machine": 0.0,
-   "minutes_in_hand": 1.1,
+   "minutes_in_hand": 1.4,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -58,13 +58,13 @@
    "surface": [
     "project"
    ],
-   "worked": 1.1
+   "worked": 1.4
   }
  ],
  "faults": [],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 5.5
+  "oldest_minutes": 5.8
  },
  "open_unheld": [],
  "processors": 10,
@@ -79,6 +79,6 @@
   "architect",
   "lens"
  ],
- "written": 1797112449.5,
- "written_at": "2026-12-12 21:54:09 UTC"
+ "written": 1797112472.6,
+ "written_at": "2026-12-12 21:54:32 UTC"
 }
