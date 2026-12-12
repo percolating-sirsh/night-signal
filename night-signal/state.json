@@ -6,7 +6,7 @@
    "claimed": 1797112734.526,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.5,
+   "minutes_in_hand": 0.6,
    "minutes_left": null,
    "module": "observatory",
    "note": null,
@@ -19,15 +19,15 @@
     "observatory",
     "contracts"
    ],
-   "worked": 0.5
+   "worked": 0.6
   },
   {
    "agent": "lens",
    "card": "console-polish",
    "claimed": 1797112589.441,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
-   "minutes_in_hand": 3.0,
+   "minutes_in_hand": 3.1,
    "minutes_left": null,
    "module": "console",
    "note": "Legibility, mobile layout and capture consistency improved; final visual check underway",
@@ -39,13 +39,13 @@
    "surface": [
     "console"
    ],
-   "worked": 3.0
+   "worked": 3.1
   },
   {
    "agent": "architect",
    "card": "integration",
    "machine": 0.0,
-   "minutes_ago": 3.2,
+   "minutes_ago": 3.3,
    "minutes_in_hand": 4.4,
    "staffed": 2.0,
    "state": "finished",
@@ -57,7 +57,7 @@
  ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 10.7
+  "oldest_minutes": 10.8
  },
  "open_unheld": [],
  "processors": 10,
@@ -65,13 +65,13 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "71a118f110408bbfb33068e2b72f49db769dc036",
-  "subject": "card: Signal confidence uses the documented percentage scale"
+  "commit": "e7e86072218a266ee0c1e58a9c1369948e7f6e5d",
+  "subject": "observatory: confidence uses percentage units across the contract and console"
  },
  "working": [
   "lens",
   "pulsar"
  ],
- "written": 1797112767.1,
- "written_at": "2026-12-12 21:59:27 UTC"
+ "written": 1797112772.6,
+ "written_at": "2026-12-12 21:59:32 UTC"
 }
