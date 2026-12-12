@@ -4,9 +4,9 @@
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
-   "last_sign_minutes_ago": 1.8,
+   "last_sign_minutes_ago": 2.4,
    "machine": 0.0,
-   "minutes_in_hand": 2.2,
+   "minutes_in_hand": 2.7,
    "minutes_left": null,
    "module": "console",
    "note": "Building the atlas and instrument layout against the agreed API",
@@ -18,15 +18,15 @@
    "surface": [
     "console"
    ],
-   "worked": 2.2
+   "worked": 2.7
   },
   {
    "agent": "architect",
    "card": "founding",
    "claimed": 1797112099.331,
-   "last_sign_minutes_ago": -0.0,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 2.5,
+   "minutes_in_hand": 3.1,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -40,27 +40,27 @@
     "contracts",
     "app"
    ],
-   "worked": 2.5
+   "worked": 3.0
   },
   {
    "agent": "pulsar",
    "card": "observatory",
    "claimed": 1797112179.468,
-   "last_sign_minutes_ago": 1.2,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
-   "minutes_in_hand": 1.2,
+   "minutes_in_hand": 1.7,
    "minutes_left": null,
    "module": "observatory",
-   "note": "Planning deterministic signal synthesis against forthcoming interface; no shared source edits",
+   "note": "Nine synthetic targets and repeatable receiver synthesis implemented in scratch",
    "of": 4,
    "reason": null,
    "staffed": 2.2,
    "state": "working",
-   "step": 1,
+   "step": 2,
    "surface": [
     "observatory"
    ],
-   "worked": 1.2
+   "worked": 1.7
   }
  ],
  "faults": [
@@ -68,7 +68,7 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 2.2
+  "oldest_minutes": 2.7
  },
  "open_unheld": [
   "archive",
@@ -80,14 +80,14 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "d50b8fc04126f40af69f8bba7396d2c95fe80f4d",
-  "subject": "card: Night Signal runs from a clean checkout and publishes a clearly labeled interactive preview"
+  "commit": "95a88927e944603806e2eff2332f0ff7bf987a0d",
+  "subject": "contracts: Night Signal separates reproducible signals from durable investigations"
  },
  "working": [
   "architect",
   "lens",
   "pulsar"
  ],
- "written": 1797112251.9,
- "written_at": "2026-12-12 21:50:51 UTC"
+ "written": 1797112282.4,
+ "written_at": "2026-12-12 21:51:22 UTC"
 }
