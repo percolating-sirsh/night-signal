@@ -2,8 +2,8 @@
  "accept": "Browser checks show no overflow or errors; tuning, target selection, pause, persistence and archive edits work; visual review improvements are applied",
  "id": "console-polish",
  "module": "console",
- "owner": null,
- "status": "open",
+ "owner": "lens",
+ "status": "doing",
  "surface": [
   "console"
  ],
