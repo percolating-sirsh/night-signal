@@ -4,9 +4,9 @@
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 5.1,
+   "minutes_in_hand": 5.2,
    "minutes_left": null,
    "module": "console",
    "note": "Building the atlas and instrument layout against the agreed API",
@@ -18,7 +18,7 @@
    "surface": [
     "console"
    ],
-   "worked": 5.1
+   "worked": 5.2
   },
   {
    "agent": "architect",
@@ -26,19 +26,19 @@
    "claimed": 1797112308.581,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 2.0,
+   "minutes_in_hand": 2.1,
    "minutes_left": null,
    "module": "app",
    "note": null,
    "of": null,
-   "reason": null,
+   "reason": "its need on .p8/schematic.json is unanswered",
    "staffed": 2.0,
-   "state": "working",
+   "state": "blocked",
    "step": null,
    "surface": [
     "app"
    ],
-   "worked": 2.0
+   "worked": 2.1
   },
   {
    "agent": "pulsar",
@@ -46,7 +46,7 @@
    "claimed": 1797112385.986,
    "last_sign_minutes_ago": 0.7,
    "machine": 0.0,
-   "minutes_in_hand": 0.7,
+   "minutes_in_hand": 0.8,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -58,13 +58,13 @@
    "surface": [
     "project"
    ],
-   "worked": 0.7
+   "worked": 0.8
   }
  ],
  "faults": [],
  "needs_unclaimed": {
-  "count": 3,
-  "oldest_minutes": 5.1
+  "count": 4,
+  "oldest_minutes": 5.2
  },
  "open_unheld": [],
  "processors": 10,
@@ -76,9 +76,8 @@
   "subject": "archive: investigations and annotations survive reopening the observatory"
  },
  "working": [
-  "architect",
   "lens"
  ],
- "written": 1797112430.4,
- "written_at": "2026-12-12 21:53:50 UTC"
+ "written": 1797112432.8,
+ "written_at": "2026-12-12 21:53:52 UTC"
 }
