@@ -1,0 +1,129 @@
+{
+  "name": "night-signal",
+  "package": "night_signal",
+  "about": "This file is the source. Boxes are modules, arrows are allowed dependencies. Nothing may import across a missing arrow. NO PATTERNS. Every tracked file belongs to exactly one module: the module lists the file by its full path in files, or the file sits under one of the module's homes, and a listed file wins over a home. A built module owns its implementation folder night_signal/<module>/_impl and its test folder tests/<module>, and nothing else. The module contracts belongs to the design stage: it lists every interface.py, every test_contract.py and every package marker by full path, and its home is fakes. So an interface and its implementation are never in the same module, and the agent that builds a module cannot commit a change to its contract, its fake or its gating tests. The module app belongs to the join stage: the composition root and the acceptance tests. The module project holds this folder and the README. A card names modules in surface and its box is exactly those modules. No box is written by hand.",
+  "status": "draft, not signed off",
+  "modules": [
+    {
+      "id": "observatory",
+      "name": "Observatory",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "OBS",
+      "table": null,
+      "homes": [
+        "night_signal/observatory/_impl",
+        "tests/observatory"
+      ],
+      "files": []
+    },
+    {
+      "id": "archive",
+      "name": "Archive",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "ARC",
+      "table": null,
+      "homes": [
+        "night_signal/archive/_impl",
+        "tests/archive"
+      ],
+      "files": []
+    },
+    {
+      "id": "console",
+      "name": "Console",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "CON2",
+      "table": null,
+      "homes": [
+        "night_signal/console/_impl",
+        "tests/console"
+      ],
+      "files": []
+    },
+    {
+      "id": "contracts",
+      "name": "Contracts",
+      "layer": "group",
+      "tier": null,
+      "prefix": "CON",
+      "table": null,
+      "homes": [
+        "fakes"
+      ],
+      "files": [
+        "night_signal/observatory/__init__.py",
+        "night_signal/observatory/interface.py",
+        "night_signal/archive/__init__.py",
+        "night_signal/archive/interface.py",
+        "night_signal/console/__init__.py",
+        "night_signal/console/interface.py",
+        "tests/observatory/test_contract.py",
+        "tests/archive/test_contract.py",
+        "tests/console/test_contract.py",
+        "tests/__init__.py",
+        "tests/util.py"
+      ]
+    },
+    {
+      "id": "app",
+      "name": "Composition root",
+      "layer": "composition",
+      "tier": null,
+      "prefix": "ACC",
+      "table": null,
+      "homes": [
+        "tests/acceptance"
+      ],
+      "files": [
+        "night_signal/__init__.py",
+        "night_signal/app.py"
+      ]
+    },
+    {
+      "id": "project",
+      "name": "Project",
+      "layer": "group",
+      "tier": null,
+      "prefix": "PRJ",
+      "table": null,
+      "homes": [
+        ".p8",
+        "tests/project"
+      ],
+      "files": [
+        ".gitignore",
+        "README.md"
+      ]
+    }
+  ],
+  "arrows": [],
+  "cards": [
+    {
+      "id": "observatory",
+      "module": "observatory",
+      "title": "Build observatory",
+      "surface": [
+        "observatory"
+      ]
+    },
+    {
+      "id": "archive",
+      "module": "archive",
+      "title": "Build archive",
+      "surface": [
+        "archive"
+      ]
+    },
+    {
+      "id": "console",
+      "module": "console",
+      "title": "Build console",
+      "surface": [
+        "console"
+      ]
+    }
+  ]
+}
