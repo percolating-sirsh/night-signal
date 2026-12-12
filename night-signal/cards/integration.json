@@ -6,7 +6,7 @@
  "id": "integration",
  "module": "app",
  "owner": "architect",
- "status": "doing",
+ "status": "done",
  "surface": [
   "app",
   "server"

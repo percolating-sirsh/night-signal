@@ -1,27 +1,6 @@
 {
  "agents": [
   {
-   "agent": "architect",
-   "card": "integration",
-   "claimed": 1797112308.581,
-   "last_sign_minutes_ago": 0.0,
-   "machine": 0.0,
-   "minutes_in_hand": 4.4,
-   "minutes_left": null,
-   "module": "app",
-   "note": "HTTP roundtrip and validation proved; waiting on schematic arrow correction before clean-copy commit",
-   "of": 4,
-   "reason": "its need on .p8/schematic.json is unanswered",
-   "staffed": 2.0,
-   "state": "working",
-   "step": 3,
-   "surface": [
-    "app",
-    "server"
-   ],
-   "worked": 4.4
-  },
-  {
    "agent": "pulsar",
    "card": "publication",
    "claimed": 1797112385.986,
@@ -40,6 +19,16 @@
     "project"
    ],
    "worked": 3.1
+  },
+  {
+   "agent": "architect",
+   "card": "integration",
+   "machine": 0.0,
+   "minutes_ago": 0.0,
+   "minutes_in_hand": 4.4,
+   "staffed": 2.0,
+   "state": "finished",
+   "worked": 4.4
   },
   {
    "agent": "lens",
@@ -71,9 +60,8 @@
   "subject": "app: receiver and investigation workflows cross a bounded local HTTP interface"
  },
  "working": [
-  "architect",
   "pulsar"
  ],
- "written": 1797112572.7,
+ "written": 1797112572.9,
  "written_at": "2026-12-12 21:56:12 UTC"
 }
