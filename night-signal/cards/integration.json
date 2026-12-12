@@ -1,11 +1,15 @@
 {
  "accept": "HTTP serves console, returns deterministic snapshots, and creates edits and reloads SQLite investigations",
+ "extended": [
+  "server"
+ ],
  "id": "integration",
  "module": "app",
  "owner": "architect",
  "status": "doing",
  "surface": [
-  "app"
+  "app",
+  "server"
  ],
  "title": "The console observes a running simulation and persists investigations through HTTP"
 }
