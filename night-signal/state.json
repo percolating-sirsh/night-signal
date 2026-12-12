@@ -40,13 +40,13 @@
     "contracts",
     "app"
    ],
-   "worked": 3.0
+   "worked": 3.1
   },
   {
    "agent": "pulsar",
    "card": "observatory",
    "claimed": 1797112179.468,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
    "minutes_in_hand": 1.7,
    "minutes_left": null,
@@ -88,6 +88,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112282.6,
- "written_at": "2026-12-12 21:51:22 UTC"
+ "written": 1797112283.3,
+ "written_at": "2026-12-12 21:51:23 UTC"
 }
