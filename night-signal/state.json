@@ -25,9 +25,9 @@
    "agent": "lens",
    "card": "console-polish",
    "claimed": 1797112589.441,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 2.4,
+   "minutes_in_hand": 2.5,
    "minutes_left": null,
    "module": "console",
    "note": null,
@@ -39,7 +39,7 @@
    "surface": [
     "console"
    ],
-   "worked": 2.4
+   "worked": 2.5
   },
   {
    "agent": "architect",
@@ -72,6 +72,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112734.5,
- "written_at": "2026-12-12 21:58:54 UTC"
+ "written": 1797112736.5,
+ "written_at": "2026-12-12 21:58:56 UTC"
 }
