@@ -1,11 +1,11 @@
 {
  "agents": [],
  "faults": [
-  "fault line: 2 needs on no named file, in no module, unclaimed for 49 minutes, past the 10 of flow.card_minutes. Asked by pulsar."
+  "fault line: 1 need on no named file, in no module, unclaimed for 45 minutes, past the 10 of flow.card_minutes. Asked by pulsar."
  ],
  "needs_unclaimed": {
-  "count": 2,
-  "oldest_minutes": 49.2
+  "count": 1,
+  "oldest_minutes": 45.3
  },
  "open_unheld": [],
  "processors": 10,
@@ -17,6 +17,6 @@
   "subject": "project: operators can capture a stable observation and understand where it is stored"
  },
  "working": [],
- "written": 1797115104.9,
- "written_at": "2026-12-12 22:38:24 UTC"
+ "written": 1797115108.3,
+ "written_at": "2026-12-12 22:38:28 UTC"
 }
