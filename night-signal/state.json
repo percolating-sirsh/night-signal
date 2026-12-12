@@ -4,7 +4,7 @@
    "agent": "architect",
    "card": "handoff",
    "machine": 0.0,
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.4,
    "minutes_in_hand": 1.0,
    "staffed": 0.3,
    "state": "finished",
@@ -14,7 +14,7 @@
    "agent": "lens",
    "card": "console-polish",
    "machine": 0.0,
-   "minutes_ago": 3.4,
+   "minutes_ago": 3.6,
    "minutes_in_hand": 3.4,
    "staffed": 0.4,
    "state": "finished",
@@ -24,7 +24,7 @@
    "agent": "pulsar",
    "card": "confidence-units",
    "machine": 0.0,
-   "minutes_ago": 3.8,
+   "minutes_ago": 3.9,
    "minutes_in_hand": 0.7,
    "staffed": 0.3,
    "state": "finished",
@@ -36,7 +36,7 @@
  ],
  "needs_unclaimed": {
   "count": 3,
-  "oldest_minutes": 14.7
+  "oldest_minutes": 14.8
  },
  "open_unheld": [],
  "processors": 10,
@@ -48,6 +48,6 @@
   "subject": "project: operators can capture a stable observation and understand where it is stored"
  },
  "working": [],
- "written": 1797113002.7,
- "written_at": "2026-12-12 22:03:22 UTC"
+ "written": 1797113011.0,
+ "written_at": "2026-12-12 22:03:30 UTC"
 }
