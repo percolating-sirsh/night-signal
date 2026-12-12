@@ -34,7 +34,7 @@
    "agent": "pulsar",
    "card": "publication",
    "machine": 0.0,
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "minutes_in_hand": 3.6,
    "staffed": 3.2,
    "state": "finished",
@@ -58,6 +58,6 @@
  "working": [
   "lens"
  ],
- "written": 1797112708.3,
- "written_at": "2026-12-12 21:58:28 UTC"
+ "written": 1797112710.9,
+ "written_at": "2026-12-12 21:58:30 UTC"
 }
