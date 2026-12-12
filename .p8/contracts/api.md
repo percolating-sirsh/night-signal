@@ -13,4 +13,4 @@ Dataclass field names in interface.py are exact JSON keys. Tuples serialize as a
 
 A session clock lives in the client. Pausing freezes elapsed; a snapshot is deterministic for the same input. Backend computes all telemetry; the browser never invents successful live API data. Recording snapshots is explicit. Draft title1–120 chars, target_id1–80 chars, notes <=4000 chars; observed_at>=0 finite, frequency1400–1440, snr finite. Update preserves observation metadata. Records are newest first.
 
-Targets: vela (Vela Echo), cygnus (Cygnus Array), lyra (Lyra Beacon), orion (Orion Drift), cassiopeia (Cassiopeia Quiet), perseus (Perseus Arc). Implementations may add more but these ids remain stable.
+Targets: vela (Vela Echo), cygnus (Cygnus Drift), kepler (Kepler Relay), orion (Orion Veil), lyra (Lyra Pulse), cassiopeia (Cassiopeia Thread), atlas (Atlas Beacon), perseus (Perseus Arc), mira (Mira Quiet). These published ids remain stable.
