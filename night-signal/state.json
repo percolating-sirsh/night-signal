@@ -24,7 +24,7 @@
    "agent": "pulsar",
    "card": "confidence-units",
    "machine": 0.0,
-   "minutes_ago": 3.7,
+   "minutes_ago": 3.8,
    "minutes_in_hand": 0.7,
    "staffed": 0.3,
    "state": "finished",
@@ -36,7 +36,7 @@
  ],
  "needs_unclaimed": {
   "count": 3,
-  "oldest_minutes": 14.6
+  "oldest_minutes": 14.7
  },
  "open_unheld": [],
  "processors": 10,
@@ -48,6 +48,6 @@
   "subject": "project: operators can capture a stable observation and understand where it is stored"
  },
  "working": [],
- "written": 1797113000.0,
- "written_at": "2026-12-12 22:03:20 UTC"
+ "written": 1797113002.7,
+ "written_at": "2026-12-12 22:03:22 UTC"
 }
