@@ -1,6 +1,27 @@
 {
  "agents": [
   {
+   "agent": "pulsar",
+   "card": "confidence-units",
+   "claimed": 1797112734.526,
+   "last_sign_minutes_ago": 0.0,
+   "machine": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "observatory",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "staffed": 0.3,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "observatory",
+    "contracts"
+   ],
+   "worked": 0.0
+  },
+  {
    "agent": "lens",
    "card": "console-polish",
    "claimed": 1797112589.441,
@@ -29,29 +50,16 @@
    "staffed": 2.0,
    "state": "finished",
    "worked": 4.4
-  },
-  {
-   "agent": "pulsar",
-   "card": "publication",
-   "machine": 0.0,
-   "minutes_ago": 2.2,
-   "minutes_in_hand": 3.6,
-   "staffed": 3.2,
-   "state": "finished",
-   "worked": 3.6
   }
  ],
  "faults": [
-  "fault line: the card confidence-units is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: 1 need on no named file, in no module, unclaimed for 10 minutes, past the 10 of flow.card_minutes. Asked by lens."
  ],
  "needs_unclaimed": {
   "count": 4,
   "oldest_minutes": 10.2
  },
- "open_unheld": [
-  "confidence-units"
- ],
+ "open_unheld": [],
  "processors": 10,
  "project": "night-signal",
  "serves": 10,
@@ -61,8 +69,9 @@
   "subject": "card: Signal confidence uses the documented percentage scale"
  },
  "working": [
-  "lens"
+  "lens",
+  "pulsar"
  ],
- "written": 1797112732.0,
- "written_at": "2026-12-12 21:58:51 UTC"
+ "written": 1797112734.5,
+ "written_at": "2026-12-12 21:58:54 UTC"
 }
