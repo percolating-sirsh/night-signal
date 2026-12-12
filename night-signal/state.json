@@ -6,7 +6,7 @@
    "claimed": 1797112930.911,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -18,13 +18,13 @@
    "surface": [
     "project"
    ],
-   "worked": 0.0
+   "worked": 0.1
   },
   {
    "agent": "lens",
    "card": "console-polish",
    "machine": 0.0,
-   "minutes_ago": 2.2,
+   "minutes_ago": 2.3,
    "minutes_in_hand": 3.4,
    "staffed": 0.4,
    "state": "finished",
@@ -34,7 +34,7 @@
    "agent": "pulsar",
    "card": "confidence-units",
    "machine": 0.0,
-   "minutes_ago": 2.6,
+   "minutes_ago": 2.7,
    "minutes_in_hand": 0.7,
    "staffed": 0.3,
    "state": "finished",
@@ -45,8 +45,8 @@
   "fault line: 2 needs on no named file, in no module, unclaimed for 13 minutes, past the 10 of flow.card_minutes. Asked by lens, pulsar."
  ],
  "needs_unclaimed": {
-  "count": 4,
-  "oldest_minutes": 13.5
+  "count": 3,
+  "oldest_minutes": 13.6
  },
  "open_unheld": [],
  "processors": 10,
@@ -60,6 +60,6 @@
  "working": [
   "architect"
  ],
- "written": 1797112930.9,
- "written_at": "2026-12-12 22:02:10 UTC"
+ "written": 1797112935.6,
+ "written_at": "2026-12-12 22:02:15 UTC"
 }
