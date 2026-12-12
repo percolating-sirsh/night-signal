@@ -33,7 +33,7 @@
    "of": null,
    "reason": "its need on .p8/schematic.json is unanswered",
    "staffed": 2.0,
-   "state": "blocked",
+   "state": "working",
    "step": null,
    "surface": [
     "app"
@@ -44,7 +44,7 @@
    "agent": "pulsar",
    "card": "publication",
    "claimed": 1797112385.986,
-   "last_sign_minutes_ago": 0.7,
+   "last_sign_minutes_ago": 0.8,
    "machine": 0.0,
    "minutes_in_hand": 0.8,
    "minutes_left": null,
@@ -76,8 +76,9 @@
   "subject": "archive: investigations and annotations survive reopening the observatory"
  },
  "working": [
+  "architect",
   "lens"
  ],
- "written": 1797112432.8,
- "written_at": "2026-12-12 21:53:52 UTC"
+ "written": 1797112435.0,
+ "written_at": "2026-12-12 21:53:54 UTC"
 }
