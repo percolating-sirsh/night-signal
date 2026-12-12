@@ -1,26 +1,6 @@
 {
  "agents": [
   {
-   "agent": "pulsar",
-   "card": "archive",
-   "claimed": 1797112311.482,
-   "last_sign_minutes_ago": 0.0,
-   "machine": 0.0,
-   "minutes_in_hand": 1.0,
-   "minutes_left": null,
-   "module": "archive",
-   "note": "SQLite create, annotate and resolve implemented with bounded validation and per-operation connections",
-   "of": 4,
-   "reason": null,
-   "staffed": 4.4,
-   "state": "working",
-   "step": 2,
-   "surface": [
-    "archive"
-   ],
-   "worked": 1.0
-  },
-  {
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
@@ -59,6 +39,16 @@
     "app"
    ],
    "worked": 1.1
+  },
+  {
+   "agent": "pulsar",
+   "card": "archive",
+   "machine": 0.0,
+   "minutes_ago": 0.0,
+   "minutes_in_hand": 1.0,
+   "staffed": 4.4,
+   "state": "finished",
+   "worked": 1.0
   }
  ],
  "faults": [
@@ -81,9 +71,8 @@
  },
  "working": [
   "architect",
-  "lens",
-  "pulsar"
+  "lens"
  ],
- "written": 1797112374.2,
+ "written": 1797112374.4,
  "written_at": "2026-12-12 21:52:54 UTC"
 }

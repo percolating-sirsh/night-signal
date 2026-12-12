@@ -2,7 +2,7 @@
  "id": "archive",
  "module": "archive",
  "owner": "pulsar",
- "status": "doing",
+ "status": "done",
  "surface": [
   "archive"
  ],
