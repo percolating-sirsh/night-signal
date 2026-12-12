@@ -2,8 +2,8 @@
  "accept": "Main CI passes, run instructions work, and public Pages preview distinguishes browser storage from backend persistence",
  "id": "publication",
  "module": "project",
- "owner": null,
- "status": "open",
+ "owner": "pulsar",
+ "status": "doing",
  "surface": [
   "project"
  ],
