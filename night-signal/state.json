@@ -6,7 +6,7 @@
    "claimed": 1797112814.016,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.4,
+   "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -19,13 +19,13 @@
     "app",
     "project"
    ],
-   "worked": 0.4
+   "worked": 0.5
   },
   {
    "agent": "lens",
    "card": "console-polish",
    "machine": 0.0,
-   "minutes_ago": 0.7,
+   "minutes_ago": 0.8,
    "minutes_in_hand": 3.4,
    "staffed": 0.4,
    "state": "finished",
@@ -35,7 +35,7 @@
    "agent": "pulsar",
    "card": "confidence-units",
    "machine": 0.0,
-   "minutes_ago": 1.0,
+   "minutes_ago": 1.1,
    "minutes_in_hand": 0.7,
    "staffed": 0.3,
    "state": "finished",
@@ -43,7 +43,7 @@
   }
  ],
  "faults": [
-  "fault line: 2 needs on no named file, in no module, unclaimed for 11 minutes, past the 10 of flow.card_minutes. Asked by lens, pulsar."
+  "fault line: 2 needs on no named file, in no module, unclaimed for 12 minutes, past the 10 of flow.card_minutes. Asked by lens, pulsar."
  ],
  "needs_unclaimed": {
   "count": 4,
@@ -55,12 +55,12 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "f179e316cc834c70d42602d42704f7f61470d5af",
-  "subject": "console: the instrument remains legible and captured observations keep their original signal"
+  "commit": "9e50cad8af8f10e5e9ab854b215bc9816e4c9c96",
+  "subject": "app: real telemetry crosses HTTP with confidence expressed as a percentage"
  },
  "working": [
   "architect"
  ],
- "written": 1797112839.3,
- "written_at": "2026-12-12 22:00:39 UTC"
+ "written": 1797112844.6,
+ "written_at": "2026-12-12 22:00:44 UTC"
 }
