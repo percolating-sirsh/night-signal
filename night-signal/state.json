@@ -4,9 +4,9 @@
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
-   "last_sign_minutes_ago": 2.7,
+   "last_sign_minutes_ago": 2.8,
    "machine": 0.0,
-   "minutes_in_hand": 3.0,
+   "minutes_in_hand": 3.1,
    "minutes_left": null,
    "module": "console",
    "note": "Building the atlas and instrument layout against the agreed API",
@@ -18,13 +18,13 @@
    "surface": [
     "console"
    ],
-   "worked": 3.0
+   "worked": 3.1
   },
   {
    "agent": "architect",
    "card": "founding",
    "machine": 0.0,
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "minutes_in_hand": 3.1,
    "staffed": 0.4,
    "state": "finished",
@@ -48,7 +48,7 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 3.0
+  "oldest_minutes": 3.1
  },
  "open_unheld": [
   "archive",
@@ -66,6 +66,6 @@
  "working": [
   "lens"
  ],
- "written": 1797112304.4,
- "written_at": "2026-12-12 21:51:44 UTC"
+ "written": 1797112306.7,
+ "written_at": "2026-12-12 21:51:46 UTC"
 }
