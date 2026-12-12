@@ -48,7 +48,7 @@
    "claimed": 1797112179.468,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 1.7,
+   "minutes_in_hand": 1.8,
    "minutes_left": null,
    "module": "observatory",
    "note": "Nine synthetic targets and repeatable receiver synthesis implemented in scratch",
@@ -60,7 +60,7 @@
    "surface": [
     "observatory"
    ],
-   "worked": 1.7
+   "worked": 1.8
   }
  ],
  "faults": [
@@ -88,6 +88,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112283.3,
- "written_at": "2026-12-12 21:51:23 UTC"
+ "written": 1797112285.1,
+ "written_at": "2026-12-12 21:51:25 UTC"
 }
