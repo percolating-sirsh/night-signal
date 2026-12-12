@@ -25,7 +25,7 @@
    "agent": "pulsar",
    "card": "publication",
    "claimed": 1797112385.986,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.3,
    "machine": 0.0,
    "minutes_in_hand": 3.0,
    "minutes_left": null,
@@ -52,24 +52,28 @@
    "worked": 6.9
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card console-polish is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 4,
   "oldest_minutes": 7.4
  },
- "open_unheld": [],
+ "open_unheld": [
+  "console-polish"
+ ],
  "processors": 10,
  "project": "night-signal",
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "29300a498330049b6d1e29b9fcd21f6e329ff2eb",
-  "subject": "project: main verifies the observatory before publishing a browser-only preview"
+  "commit": "f5b7a2afd5cc7d2c746e8b0bfdd06b5f60329dde",
+  "subject": "card: The atlas and investigation workflow remain legible and reliable on desktop and mobile"
  },
  "working": [
   "architect",
   "pulsar"
  ],
- "written": 1797112564.8,
- "written_at": "2026-12-12 21:56:04 UTC"
+ "written": 1797112566.3,
+ "written_at": "2026-12-12 21:56:06 UTC"
 }
