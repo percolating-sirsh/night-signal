@@ -6,7 +6,7 @@
    "claimed": 1797112122.076,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 6.8,
+   "minutes_in_hand": 6.9,
    "minutes_left": null,
    "module": "console",
    "note": "Atlas, signal plots, receiver controls and archive put; browser QA pending",
@@ -18,7 +18,7 @@
    "surface": [
     "console"
    ],
-   "worked": 6.8
+   "worked": 6.9
   },
   {
    "agent": "architect",
@@ -26,7 +26,7 @@
    "claimed": 1797112308.581,
    "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
-   "minutes_in_hand": 3.7,
+   "minutes_in_hand": 3.8,
    "minutes_left": null,
    "module": "app",
    "note": "HTTP roundtrip and validation proved; waiting on schematic arrow correction before clean-copy commit",
@@ -39,7 +39,7 @@
     "app",
     "server"
    ],
-   "worked": 3.7
+   "worked": 3.8
   },
   {
    "agent": "pulsar",
@@ -47,7 +47,7 @@
    "claimed": 1797112385.986,
    "last_sign_minutes_ago": 0.8,
    "machine": 0.0,
-   "minutes_in_hand": 2.4,
+   "minutes_in_hand": 2.5,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -59,13 +59,13 @@
    "surface": [
     "project"
    ],
-   "worked": 2.4
+   "worked": 2.5
   }
  ],
  "faults": [],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 6.8
+  "oldest_minutes": 6.9
  },
  "open_unheld": [],
  "processors": 10,
@@ -81,6 +81,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112531.6,
- "written_at": "2026-12-12 21:55:31 UTC"
+ "written": 1797112534.2,
+ "written_at": "2026-12-12 21:55:34 UTC"
 }
