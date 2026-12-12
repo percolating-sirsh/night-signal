@@ -4,7 +4,7 @@
    "agent": "architect",
    "card": "handoff",
    "claimed": 1797112930.911,
-   "last_sign_minutes_ago": -0.0,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
    "minutes_in_hand": 0.9,
    "minutes_left": null,
@@ -60,6 +60,6 @@
  "working": [
   "architect"
  ],
- "written": 1797112986.2,
+ "written": 1797112986.4,
  "written_at": "2026-12-12 22:03:06 UTC"
 }
