@@ -53,5 +53,5 @@ def synthesize(elapsed: float, target: Target, frequency: float, gain: float) ->
     snr = round(1.2 + response * gain * .37 * amplitude * (.8 + .2 * phase), 2)
     return Snapshot(elapsed, target.id, frequency, gain, snr,
                     round(.12 + response * gain * .021 * amplitude, 3),
-                    round(drift * 1000, 2), round(min(.99, .21 + snr / 38), 3),
+                    round(drift * 1000, 2), round(min(99.0, 21.0 + snr / 38 * 100), 2),
                     spectrum, waveform, events(elapsed, target, response))

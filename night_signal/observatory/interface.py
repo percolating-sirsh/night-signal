@@ -29,6 +29,7 @@ class SignalEvent:
 
 @dataclass(frozen=True)
 class Snapshot:
+    """Confidence is a percentage0–100; trace samples alone are normalized0–1."""
     elapsed: float
     target_id: str
     frequency: float
