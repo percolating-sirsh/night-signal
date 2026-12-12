@@ -207,6 +207,16 @@
         "console"
       ],
       "accept": "Browser checks show no overflow or errors; tuning, target selection, pause, persistence and archive edits work; visual review improvements are applied"
+    },
+    {
+      "id": "confidence-units",
+      "module": "observatory",
+      "title": "Signal confidence uses the documented percentage scale",
+      "surface": [
+        "observatory",
+        "contracts"
+      ],
+      "accept": "Known tuned snapshot confidence is a percentage between0and100 and agrees with the HTTP contract and console"
     }
   ]
 }
