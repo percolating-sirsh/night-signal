@@ -6,7 +6,7 @@
    "claimed": 1797112122.076,
    "last_sign_minutes_ago": 0.8,
    "machine": 0.0,
-   "minutes_in_hand": 1.1,
+   "minutes_in_hand": 1.2,
    "minutes_left": null,
    "module": "console",
    "note": "Building the atlas and instrument layout against the agreed API",
@@ -18,7 +18,7 @@
    "surface": [
     "console"
    ],
-   "worked": 1.1
+   "worked": 1.2
   },
   {
    "agent": "architect",
@@ -46,7 +46,7 @@
    "agent": "pulsar",
    "card": "observatory",
    "claimed": 1797112179.468,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
@@ -68,25 +68,26 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 1.1
+  "oldest_minutes": 1.2
  },
  "open_unheld": [
   "archive",
-  "integration"
+  "integration",
+  "publication"
  ],
  "processors": 10,
  "project": "night-signal",
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "43a732261c09832eb81d84ca770c9b2dcd237a37",
-  "subject": "card: The console observes a running simulation and persists investigations through HTTP"
+  "commit": "d50b8fc04126f40af69f8bba7396d2c95fe80f4d",
+  "subject": "card: Night Signal runs from a clean checkout and publishes a clearly labeled interactive preview"
  },
  "working": [
   "architect",
   "lens",
   "pulsar"
  ],
- "written": 1797112189.5,
- "written_at": "2026-12-12 21:49:49 UTC"
+ "written": 1797112191.9,
+ "written_at": "2026-12-12 21:49:51 UTC"
 }

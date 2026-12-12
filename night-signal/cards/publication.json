@@ -1,0 +1,11 @@
+{
+ "accept": "Main CI passes, run instructions work, and public Pages preview distinguishes browser storage from backend persistence",
+ "id": "publication",
+ "module": "project",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "project"
+ ],
+ "title": "Night Signal runs from a clean checkout and publishes a clearly labeled interactive preview"
+}
