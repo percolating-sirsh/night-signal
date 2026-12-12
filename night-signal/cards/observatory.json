@@ -1,0 +1,10 @@
+{
+ "id": "observatory",
+ "module": "observatory",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "observatory"
+ ],
+ "title": "Build observatory"
+}
