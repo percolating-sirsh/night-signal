@@ -4,9 +4,9 @@
    "agent": "lens",
    "card": "console-polish",
    "claimed": 1797112589.441,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "console",
    "note": null,
@@ -18,15 +18,15 @@
    "surface": [
     "console"
    ],
-   "worked": 0.1
+   "worked": 0.2
   },
   {
    "agent": "pulsar",
    "card": "publication",
    "claimed": 1797112385.986,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 3.5,
+   "minutes_in_hand": 3.6,
    "minutes_left": null,
    "module": "project",
    "note": "Main-only verify+Pages workflow and static export ready; explicit HTTP transport module fixes ownership",
@@ -54,7 +54,7 @@
  "faults": [],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 7.9
+  "oldest_minutes": 8.0
  },
  "open_unheld": [],
  "processors": 10,
@@ -69,6 +69,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112597.3,
- "written_at": "2026-12-12 21:56:37 UTC"
+ "written": 1797112599.7,
+ "written_at": "2026-12-12 21:56:39 UTC"
 }
