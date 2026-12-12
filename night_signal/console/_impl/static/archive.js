@@ -1,15 +1,17 @@
 /** @param {(url:string,options?:object)=>Promise<object>} request @param {(text:string)=>void} toast @param {()=>object} current */
 export function setupArchive(request,toast,current){
   const dialog=document.querySelector('#investigation-dialog'),archive=document.querySelector('#archive-dialog');
-  document.querySelector('#record').addEventListener('click',()=>openRecord(dialog,current(),toast));
+  let captured=null;
+  const record=()=>{const state=current();captured={...state,target:state.target?{...state.target}:null,snapshot:state.snapshot?{...state.snapshot}:null};openRecord(dialog,captured,toast);};
+  document.querySelector('#record').addEventListener('click',record);
   document.querySelector('#archive-nav').addEventListener('click',()=>showArchive(archive,request,toast));
   document.querySelector('#investigation-form').addEventListener('submit',async e=>{
-    e.preventDefault();const state=current();if(!state.snapshot){toast('Wait for a signal before recording.');return;}
+    e.preventDefault();const state=captured;if(!state?.snapshot){toast('Wait for a signal before recording.');return;}
     const button=e.target.querySelector('button[type=submit]');button.disabled=true;
     try{await request('/api/investigations',{method:'POST',body:JSON.stringify({target_id:state.target.id,title:document.querySelector('#investigation-title').value.trim(),notes:document.querySelector('#investigation-notes').value,observed_at:state.elapsed,frequency:state.snapshot.frequency,snr:state.snapshot.snr})});dialog.close();toast('Investigation saved to the station archive.');}
     catch(error){toast(error.message);}finally{button.disabled=false;}
   });
-  return {record:()=>openRecord(dialog,current(),toast),archive:()=>showArchive(archive,request,toast)};
+  return {record,archive:()=>showArchive(archive,request,toast)};
 }
 /** @param {HTMLDialogElement} dialog @param {object} state @param {Function} toast */
 function openRecord(dialog,state,toast){

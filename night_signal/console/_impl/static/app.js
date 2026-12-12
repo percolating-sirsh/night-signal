@@ -11,7 +11,7 @@ async function main(){
   const archive=setupArchive(request,toast,()=>state);
   controls(state,atlas,archive,request);
   const tick=async()=>{const now=performance.now();if(!state.paused)state.elapsed+=(now-state.last)/1000;state.last=now;document.querySelector('#elapsed').textContent=clock(state.elapsed);if(state.target&&!state.paused&&!state.busy)await acquire(state,atlas,request);};
-  request('/api/targets').then(data=>{state.targets=data.targets;selectTarget(state,'vela',atlas,request);renderTargets(state,atlas,request);acquire(state,atlas,request);}).catch(e=>{status(false);toast(e.message);});
+  request('/api/targets').then(data=>{state.targets=data.targets;selectTarget(state,'vela',atlas,request);}).catch(e=>{status(false);toast(e.message);});
   setInterval(tick,1000);window.addEventListener('resize',()=>{if(state.snapshot)drawSignals(state.snapshot);});
 }
 /** @param {object} state @param {object} atlas @returns {Promise<void>} */
@@ -59,7 +59,7 @@ function controls(state,atlas,archive,request){
 /** @returns {void} */
 function tuningLabels(){document.querySelector('#frequency-value').textContent=Number(document.querySelector('#frequency').value).toFixed(2)+' MHz';document.querySelector('#gain-value').textContent=document.querySelector('#gain').value+' %';}
 /** @param {boolean} connected */
-function status(connected){document.querySelector('#connection').textContent=connected?'RECEIVING TRANSMISSION':'CONNECTION LOST';document.querySelector('.status-dot').style.background=connected?'#849478':'#c45e30';}
+function status(connected){document.querySelector('#connection').textContent=connected?(document.body.dataset.mode==='demo'?'DEMO / BROWSER':'RECEIVING TRANSMISSION'):'CONNECTION LOST';document.querySelector('.status-dot').style.background=connected?'#849478':'#c45e30';document.querySelector('#station-state').textContent=connected?'ALL SYSTEMS NOMINAL':'RECEIVER OFFLINE';}
 /** @param {string} message */
 function toast(message){const box=document.querySelector('#toast');box.textContent=message;box.classList.add('visible');setTimeout(()=>box.classList.remove('visible'),4500);}
 main().catch(error=>{status(false);toast(error.message);});
