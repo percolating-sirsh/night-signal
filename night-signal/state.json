@@ -2,19 +2,29 @@
  "agents": [
   {
    "agent": "architect",
-   "card": "integration",
+   "card": "join-observatory",
+   "claimed": 1797112814.016,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_ago": 3.7,
-   "minutes_in_hand": 4.4,
-   "staffed": 2.0,
-   "state": "finished",
-   "worked": 4.4
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "app",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "staffed": 0.7,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "app"
+   ],
+   "worked": 0.0
   },
   {
    "agent": "lens",
    "card": "console-polish",
    "machine": 0.0,
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.3,
    "minutes_in_hand": 3.4,
    "staffed": 0.4,
    "state": "finished",
@@ -24,7 +34,7 @@
    "agent": "pulsar",
    "card": "confidence-units",
    "machine": 0.0,
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.6,
    "minutes_in_hand": 0.7,
    "staffed": 0.3,
    "state": "finished",
@@ -32,16 +42,13 @@
   }
  ],
  "faults": [
-  "fault line: the card join-observatory is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: 2 needs on no named file, in no module, unclaimed for 11 minutes, past the 10 of flow.card_minutes. Asked by lens, pulsar."
  ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 11.2
+  "oldest_minutes": 11.5
  },
- "open_unheld": [
-  "join-observatory"
- ],
+ "open_unheld": [],
  "processors": 10,
  "project": "night-signal",
  "serves": 10,
@@ -50,7 +57,9 @@
   "commit": "f179e316cc834c70d42602d42704f7f61470d5af",
   "subject": "console: the instrument remains legible and captured observations keep their original signal"
  },
- "working": [],
- "written": 1797112796.3,
- "written_at": "2026-12-12 21:59:56 UTC"
+ "working": [
+  "architect"
+ ],
+ "written": 1797112814.0,
+ "written_at": "2026-12-12 22:00:14 UTC"
 }

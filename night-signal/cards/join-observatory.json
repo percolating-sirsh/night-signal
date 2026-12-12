@@ -1,8 +1,8 @@
 {
  "id": "join-observatory",
  "module": "app",
- "owner": null,
- "status": "open",
+ "owner": "architect",
+ "status": "doing",
  "surface": [
   "app"
  ],
