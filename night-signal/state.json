@@ -4,7 +4,7 @@
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
-   "last_sign_minutes_ago": -0.0,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
    "minutes_in_hand": 5.1,
    "minutes_left": null,
@@ -24,7 +24,7 @@
    "agent": "architect",
    "card": "integration",
    "claimed": 1797112308.581,
-   "last_sign_minutes_ago": 0.6,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
    "minutes_in_hand": 2.0,
    "minutes_left": null,
@@ -79,6 +79,6 @@
   "architect",
   "lens"
  ],
- "written": 1797112428.0,
- "written_at": "2026-12-12 21:53:47 UTC"
+ "written": 1797112430.4,
+ "written_at": "2026-12-12 21:53:50 UTC"
 }
