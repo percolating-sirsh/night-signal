@@ -21,28 +21,6 @@
    "worked": 2.7
   },
   {
-   "agent": "architect",
-   "card": "founding",
-   "claimed": 1797112099.331,
-   "last_sign_minutes_ago": 0.0,
-   "machine": 0.0,
-   "minutes_in_hand": 3.1,
-   "minutes_left": null,
-   "module": "project",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "staffed": 0.4,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "project",
-    "contracts",
-    "app"
-   ],
-   "worked": 3.1
-  },
-  {
    "agent": "pulsar",
    "card": "observatory",
    "claimed": 1797112179.468,
@@ -61,10 +39,22 @@
     "observatory"
    ],
    "worked": 1.8
+  },
+  {
+   "agent": "architect",
+   "card": "founding",
+   "machine": 0.0,
+   "minutes_ago": 0.0,
+   "minutes_in_hand": 3.1,
+   "staffed": 0.4,
+   "state": "finished",
+   "worked": 3.1
   }
  ],
  "faults": [
-  "fault line: the card archive is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card archive is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card integration is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card publication is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 2,
@@ -84,10 +74,9 @@
   "subject": "contracts: Night Signal separates reproducible signals from durable investigations"
  },
  "working": [
-  "architect",
   "lens",
   "pulsar"
  ],
- "written": 1797112285.1,
+ "written": 1797112285.2,
  "written_at": "2026-12-12 21:51:25 UTC"
 }

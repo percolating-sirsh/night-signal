@@ -3,7 +3,7 @@
  "id": "founding",
  "module": "project",
  "owner": "architect",
- "status": "doing",
+ "status": "done",
  "surface": [
   "project",
   "contracts",
