@@ -1,12 +1,32 @@
 {
  "agents": [
   {
+   "agent": "pulsar",
+   "card": "archive",
+   "claimed": 1797112311.482,
+   "last_sign_minutes_ago": -0.0,
+   "machine": 0.0,
+   "minutes_in_hand": -0.0,
+   "minutes_left": null,
+   "module": "archive",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "staffed": 4.4,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "archive"
+   ],
+   "worked": -0.0
+  },
+  {
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
    "last_sign_minutes_ago": 2.8,
    "machine": 0.0,
-   "minutes_in_hand": 3.1,
+   "minutes_in_hand": 3.2,
    "minutes_left": null,
    "module": "console",
    "note": "Building the atlas and instrument layout against the agreed API",
@@ -18,7 +38,7 @@
    "surface": [
     "console"
    ],
-   "worked": 3.1
+   "worked": 3.2
   },
   {
    "agent": "architect",
@@ -39,28 +59,16 @@
     "app"
    ],
    "worked": 0.0
-  },
-  {
-   "agent": "pulsar",
-   "card": "observatory",
-   "machine": 0.0,
-   "minutes_ago": 0.1,
-   "minutes_in_hand": 2.1,
-   "staffed": 2.2,
-   "state": "finished",
-   "worked": 2.1
   }
  ],
  "faults": [
-  "fault line: the card archive is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card publication is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 3.1
+  "oldest_minutes": 3.2
  },
  "open_unheld": [
-  "archive",
   "publication"
  ],
  "processors": 10,
@@ -73,8 +81,9 @@
  },
  "working": [
   "architect",
-  "lens"
+  "lens",
+  "pulsar"
  ],
- "written": 1797112308.6,
- "written_at": "2026-12-12 21:51:48 UTC"
+ "written": 1797112311.5,
+ "written_at": "2026-12-12 21:51:51 UTC"
 }
