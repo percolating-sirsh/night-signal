@@ -2,8 +2,8 @@
  "accept": "Typed interfaces, fakes, design mockup and ownership map define the approved Night Signal concept",
  "id": "founding",
  "module": "project",
- "owner": null,
- "status": "open",
+ "owner": "architect",
+ "status": "doing",
  "surface": [
   "project",
   "contracts",
