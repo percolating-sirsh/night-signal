@@ -2,7 +2,7 @@
  "id": "console",
  "module": "console",
  "owner": "lens",
- "status": "doing",
+ "status": "done",
  "surface": [
   "console"
  ],
