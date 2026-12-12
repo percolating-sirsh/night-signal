@@ -1,9 +1,47 @@
-"""Contract for Observatory. The design stage writes this file. Agents read it and never change it.
+"""Synthetic observatory contract. build() -> Observatory; no IO or hidden clock.
 
-Build signature: night_signal.observatory._impl.build() -> Observatory
+Snapshot values depend only on the explicit elapsed time and receiver settings.
 """
-from typing import Protocol
+from dataclasses import dataclass
+from typing import Literal, Protocol
 
+@dataclass(frozen=True)
+class Target:
+    id: str
+    name: str
+    designation: str
+    ra: str
+    dec: str
+    x: float
+    y: float
+    kind: str
+    distance: str
+    description: str
+    frequency: float
+
+@dataclass(frozen=True)
+class SignalEvent:
+    id: str
+    time: float
+    level: Literal["info", "watch", "signal"]
+    title: str
+    detail: str
+
+@dataclass(frozen=True)
+class Snapshot:
+    elapsed: float
+    target_id: str
+    frequency: float
+    gain: float
+    snr: float
+    flux: float
+    drift: float
+    confidence: float
+    spectrum: tuple[float, ...]
+    waveform: tuple[float, ...]
+    events: tuple[SignalEvent, ...]
 
 class Observatory(Protocol):
-    """Replace this with the operations Observatory offers. Each one needs a clause in the commit that adds it."""
+    """Reject unknown targets and nonfinite/out-of-range inputs with ValueError."""
+    def targets(self) -> tuple[Target, ...]: ...
+    def snapshot(self, elapsed: float, target_id: str, frequency: float, gain: float) -> Snapshot: ...

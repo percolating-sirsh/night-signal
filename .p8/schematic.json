@@ -2,7 +2,7 @@
   "name": "night-signal",
   "package": "night_signal",
   "about": "This file is the source. Boxes are modules, arrows are allowed dependencies. Nothing may import across a missing arrow. NO PATTERNS. Every tracked file belongs to exactly one module: the module lists the file by its full path in files, or the file sits under one of the module's homes, and a listed file wins over a home. A built module owns its implementation folder night_signal/<module>/_impl and its test folder tests/<module>, and nothing else. The module contracts belongs to the design stage: it lists every interface.py, every test_contract.py and every package marker by full path, and its home is fakes. So an interface and its implementation are never in the same module, and the agent that builds a module cannot commit a change to its contract, its fake or its gating tests. The module app belongs to the join stage: the composition root and the acceptance tests. The module project holds this folder and the README. A card names modules in surface and its box is exactly those modules. No box is written by hand.",
-  "status": "draft, not signed off",
+  "status": "Concept approved by user: \u201cok do it\u201d, Night Signal, 2026-12-12; explicit-module design delegated to agents.",
   "modules": [
     {
       "id": "observatory",
@@ -75,7 +75,8 @@
       "prefix": "ACC",
       "table": null,
       "homes": [
-        "tests/acceptance"
+        "tests/acceptance",
+        "night_signal/server"
       ],
       "files": [
         "night_signal/__init__.py",
@@ -91,15 +92,32 @@
       "table": null,
       "homes": [
         ".p8",
-        "tests/project"
+        "tests/project",
+        ".github",
+        "scripts"
       ],
       "files": [
         ".gitignore",
-        "README.md"
+        "README.md",
+        "requirements.txt",
+        "pyproject.toml"
       ]
     }
   ],
-  "arrows": [],
+  "arrows": [
+    [
+      "app",
+      "observatory"
+    ],
+    [
+      "app",
+      "archive"
+    ],
+    [
+      "app",
+      "console"
+    ]
+  ],
   "cards": [
     {
       "id": "observatory",

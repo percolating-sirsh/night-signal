@@ -1,9 +1,33 @@
-"""Contract for Archive. The design stage writes this file. Agents read it and never change it.
+"""Durable investigation contract. build(path: str) -> Archive.
 
-Build signature: night_signal.archive._impl.build() -> Archive
+SQLite storage survives a new build(path). Use a new connection per operation.
 """
-from typing import Protocol
+from dataclasses import dataclass
+from typing import Literal, Protocol
 
+@dataclass(frozen=True)
+class InvestigationDraft:
+    target_id: str
+    title: str
+    notes: str
+    observed_at: float
+    frequency: float
+    snr: float
+
+@dataclass(frozen=True)
+class Investigation:
+    id: str
+    target_id: str
+    title: str
+    notes: str
+    status: Literal["open", "resolved"]
+    created_at: str
+    observed_at: float
+    frequency: float
+    snr: float
 
 class Archive(Protocol):
-    """Replace this with the operations Archive offers. Each one needs a clause in the commit that adds it."""
+    """Invalid input raises ValueError; updating an unknown id raises KeyError."""
+    def list(self) -> tuple[Investigation, ...]: ...
+    def create(self, draft: InvestigationDraft) -> Investigation: ...
+    def update(self, investigation_id: str, notes: str, status: str) -> Investigation: ...

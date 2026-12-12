@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .p8/book/
 .p8/site/
+.data/
+.venv/

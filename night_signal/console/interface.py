@@ -1,9 +1,9 @@
-"""Contract for Console. The design stage writes this file. Agents read it and never change it.
+"""Console asset contract. build() -> Console.
 
-Build signature: night_signal.console._impl.build() -> Console
+Assets live beside implementation in static/. No network fetch is needed.
 """
 from typing import Protocol
 
-
 class Console(Protocol):
-    """Replace this with the operations Console offers. Each one needs a clause in the commit that adds it."""
+    """Unknown assets and traversal return None. Root serves index.html."""
+    def asset(self, name: str) -> tuple[bytes, str] | None: ...
