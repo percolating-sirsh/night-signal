@@ -217,6 +217,15 @@
         "contracts"
       ],
       "accept": "Known tuned snapshot confidence is a percentage between0and100 and agrees with the HTTP contract and console"
+    },
+    {
+      "id": "handoff",
+      "module": "project",
+      "title": "Operators can use the controls and distinguish local and public data storage",
+      "surface": [
+        "project"
+      ],
+      "accept": "README explains keyboard controls capture and storage modes; completed interface requests are answered on record"
     }
   ]
 }
