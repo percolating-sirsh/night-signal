@@ -48,7 +48,7 @@
    "claimed": 1797112179.468,
    "last_sign_minutes_ago": 1.1,
    "machine": 0.0,
-   "minutes_in_hand": 1.1,
+   "minutes_in_hand": 1.2,
    "minutes_left": null,
    "module": "observatory",
    "note": "Planning deterministic signal synthesis against forthcoming interface; no shared source edits",
@@ -60,7 +60,7 @@
    "surface": [
     "observatory"
    ],
-   "worked": 1.1
+   "worked": 1.2
   }
  ],
  "faults": [
@@ -88,6 +88,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112247.1,
- "written_at": "2026-12-12 21:50:47 UTC"
+ "written": 1797112249.5,
+ "written_at": "2026-12-12 21:50:49 UTC"
 }
