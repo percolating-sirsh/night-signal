@@ -2,8 +2,8 @@
  "accept": "README explains keyboard controls capture and storage modes; completed interface requests are answered on record",
  "id": "handoff",
  "module": "project",
- "owner": null,
- "status": "open",
+ "owner": "architect",
+ "status": "doing",
  "surface": [
   "project"
  ],
