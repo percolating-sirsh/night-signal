@@ -4,29 +4,29 @@
    "agent": "pulsar",
    "card": "archive",
    "claimed": 1797112311.482,
-   "last_sign_minutes_ago": -0.0,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": -0.0,
+   "minutes_in_hand": 0.9,
    "minutes_left": null,
    "module": "archive",
-   "note": null,
-   "of": null,
+   "note": "SQLite create, annotate and resolve implemented with bounded validation and per-operation connections",
+   "of": 4,
    "reason": null,
    "staffed": 4.4,
    "state": "working",
-   "step": null,
+   "step": 2,
    "surface": [
     "archive"
    ],
-   "worked": -0.0
+   "worked": 0.9
   },
   {
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
-   "last_sign_minutes_ago": 2.8,
+   "last_sign_minutes_ago": 3.8,
    "machine": 0.0,
-   "minutes_in_hand": 3.2,
+   "minutes_in_hand": 4.1,
    "minutes_left": null,
    "module": "console",
    "note": "Building the atlas and instrument layout against the agreed API",
@@ -38,15 +38,15 @@
    "surface": [
     "console"
    ],
-   "worked": 3.2
+   "worked": 4.1
   },
   {
    "agent": "architect",
    "card": "integration",
    "claimed": 1797112308.581,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 1.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 1.0,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -58,7 +58,7 @@
    "surface": [
     "app"
    ],
-   "worked": 0.0
+   "worked": 1.0
   }
  ],
  "faults": [
@@ -66,7 +66,7 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 3.2
+  "oldest_minutes": 4.1
  },
  "open_unheld": [
   "publication"
@@ -84,6 +84,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112311.5,
- "written_at": "2026-12-12 21:51:51 UTC"
+ "written": 1797112368.3,
+ "written_at": "2026-12-12 21:52:48 UTC"
 }
