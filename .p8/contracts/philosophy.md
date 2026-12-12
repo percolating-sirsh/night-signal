@@ -80,4 +80,9 @@ These were tensions in the first draft. The supervisor asked for the plain ones 
 
 ## This project
 
-Not signed off. What this project believes and what it refuses, beyond the above, as short statements an agent can decide from.
+The user approved Night Signal and delegated implementation with “ok do it” on 2026-12-12.
+- Every observation is labelled simulated. We never present fictional signals as scientific discoveries.
+- A control changes the observable system; decorative controls are refused.
+- Investigations survive a server restart. Unsaved telemetry remains reproducible from elapsed time and receiver settings.
+- The atlas is the workspace, not a hero image above a dashboard.
+- The application runs locally without credentials or paid services.
