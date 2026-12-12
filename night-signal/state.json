@@ -4,9 +4,9 @@
    "agent": "architect",
    "card": "join-observatory",
    "claimed": 1797112814.016,
-   "last_sign_minutes_ago": -0.0,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.3,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -19,13 +19,13 @@
     "app",
     "project"
    ],
-   "worked": 0.3
+   "worked": 0.4
   },
   {
    "agent": "lens",
    "card": "console-polish",
    "machine": 0.0,
-   "minutes_ago": 0.6,
+   "minutes_ago": 0.7,
    "minutes_in_hand": 3.4,
    "staffed": 0.4,
    "state": "finished",
@@ -47,7 +47,7 @@
  ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 11.9
+  "oldest_minutes": 12.0
  },
  "open_unheld": [],
  "processors": 10,
@@ -61,6 +61,6 @@
  "working": [
   "architect"
  ],
- "written": 1797112833.8,
- "written_at": "2026-12-12 22:00:33 UTC"
+ "written": 1797112839.3,
+ "written_at": "2026-12-12 22:00:39 UTC"
 }
