@@ -4,9 +4,9 @@
    "agent": "architect",
    "card": "integration",
    "claimed": 1797112308.581,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 4.3,
+   "minutes_in_hand": 4.4,
    "minutes_left": null,
    "module": "app",
    "note": "HTTP roundtrip and validation proved; waiting on schematic arrow correction before clean-copy commit",
@@ -19,7 +19,7 @@
     "app",
     "server"
    ],
-   "worked": 4.3
+   "worked": 4.4
   },
   {
    "agent": "pulsar",
@@ -27,7 +27,7 @@
    "claimed": 1797112385.986,
    "last_sign_minutes_ago": 0.3,
    "machine": 0.0,
-   "minutes_in_hand": 3.0,
+   "minutes_in_hand": 3.1,
    "minutes_left": null,
    "module": "project",
    "note": "Main-only verify+Pages workflow and static export ready; explicit HTTP transport module fixes ownership",
@@ -39,13 +39,13 @@
    "surface": [
     "project"
    ],
-   "worked": 3.0
+   "worked": 3.1
   },
   {
    "agent": "lens",
    "card": "console",
    "machine": 0.0,
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "minutes_in_hand": 6.9,
    "staffed": 1.2,
    "state": "finished",
@@ -57,7 +57,7 @@
  ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 7.4
+  "oldest_minutes": 7.5
  },
  "open_unheld": [
   "console-polish"
@@ -67,13 +67,13 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "f5b7a2afd5cc7d2c746e8b0bfdd06b5f60329dde",
-  "subject": "card: The atlas and investigation workflow remain legible and reliable on desktop and mobile"
+  "commit": "1856d9ae4fa4700148fa19c4684f5df30747219f",
+  "subject": "app: receiver and investigation workflows cross a bounded local HTTP interface"
  },
  "working": [
   "architect",
   "pulsar"
  ],
- "written": 1797112566.3,
- "written_at": "2026-12-12 21:56:06 UTC"
+ "written": 1797112570.2,
+ "written_at": "2026-12-12 21:56:10 UTC"
 }
