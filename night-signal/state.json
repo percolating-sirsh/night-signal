@@ -24,7 +24,7 @@
    "agent": "architect",
    "card": "integration",
    "claimed": 1797112308.581,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
    "minutes_in_hand": 3.7,
    "minutes_left": null,
@@ -45,7 +45,7 @@
    "agent": "pulsar",
    "card": "publication",
    "claimed": 1797112385.986,
-   "last_sign_minutes_ago": 0.7,
+   "last_sign_minutes_ago": 0.8,
    "machine": 0.0,
    "minutes_in_hand": 2.4,
    "minutes_left": null,
@@ -73,14 +73,14 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "ae954e64e0c59a02a1a96cf3f8dc28134488bd46",
-  "subject": "archive: investigations and annotations survive reopening the observatory"
+  "commit": "c0f8854ffff40a197a3396cc49976b4830bf193b",
+  "subject": "console: observers explore a celestial atlas and preserve signals in an investigation archive"
  },
  "working": [
   "architect",
   "lens",
   "pulsar"
  ],
- "written": 1797112528.1,
- "written_at": "2026-12-12 21:55:28 UTC"
+ "written": 1797112531.4,
+ "written_at": "2026-12-12 21:55:31 UTC"
 }
