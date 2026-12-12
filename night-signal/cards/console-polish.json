@@ -3,7 +3,7 @@
  "id": "console-polish",
  "module": "console",
  "owner": "lens",
- "status": "doing",
+ "status": "done",
  "surface": [
   "console"
  ],
