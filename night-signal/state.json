@@ -4,9 +4,9 @@
    "agent": "lens",
    "card": "console-polish",
    "claimed": 1797112589.441,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.2,
    "machine": 0.0,
-   "minutes_in_hand": 2.0,
+   "minutes_in_hand": 2.1,
    "minutes_left": null,
    "module": "console",
    "note": null,
@@ -18,13 +18,13 @@
    "surface": [
     "console"
    ],
-   "worked": 2.0
+   "worked": 2.1
   },
   {
    "agent": "architect",
    "card": "integration",
    "machine": 0.0,
-   "minutes_ago": 2.3,
+   "minutes_ago": 2.4,
    "minutes_in_hand": 4.4,
    "staffed": 2.0,
    "state": "finished",
@@ -34,30 +34,34 @@
    "agent": "pulsar",
    "card": "publication",
    "machine": 0.0,
-   "minutes_ago": 1.9,
+   "minutes_ago": 2.0,
    "minutes_in_hand": 3.6,
    "staffed": 3.2,
    "state": "finished",
    "worked": 3.6
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card confidence-units is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 9.8
+  "oldest_minutes": 9.9
  },
- "open_unheld": [],
+ "open_unheld": [
+  "confidence-units"
+ ],
  "processors": 10,
  "project": "night-signal",
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "8fa29634d3cab53496971498276038895fda2606",
-  "subject": "project: local preview instructions select the browser demo explicitly"
+  "commit": "71a118f110408bbfb33068e2b72f49db769dc036",
+  "subject": "card: Signal confidence uses the documented percentage scale"
  },
  "working": [
   "lens"
  ],
- "written": 1797112710.9,
- "written_at": "2026-12-12 21:58:30 UTC"
+ "written": 1797112718.1,
+ "written_at": "2026-12-12 21:58:38 UTC"
 }

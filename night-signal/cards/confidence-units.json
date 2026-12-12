@@ -1,0 +1,12 @@
+{
+ "accept": "Known tuned snapshot confidence is a percentage between0and100 and agrees with the HTTP contract and console",
+ "id": "confidence-units",
+ "module": "observatory",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "observatory",
+  "contracts"
+ ],
+ "title": "Signal confidence uses the documented percentage scale"
+}
