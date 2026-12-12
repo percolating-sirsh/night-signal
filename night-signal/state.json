@@ -4,9 +4,9 @@
    "agent": "lens",
    "card": "console-polish",
    "claimed": 1797112589.441,
-   "last_sign_minutes_ago": 0.3,
+   "last_sign_minutes_ago": 0.4,
    "machine": 0.0,
-   "minutes_in_hand": 3.1,
+   "minutes_in_hand": 3.3,
    "minutes_left": null,
    "module": "console",
    "note": "Legibility, mobile layout and capture consistency improved; final visual check underway",
@@ -18,13 +18,13 @@
    "surface": [
     "console"
    ],
-   "worked": 3.1
+   "worked": 3.3
   },
   {
    "agent": "architect",
    "card": "integration",
    "machine": 0.0,
-   "minutes_ago": 3.4,
+   "minutes_ago": 3.5,
    "minutes_in_hand": 4.4,
    "staffed": 2.0,
    "state": "finished",
@@ -34,7 +34,7 @@
    "agent": "pulsar",
    "card": "confidence-units",
    "machine": 0.0,
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "minutes_in_hand": 0.7,
    "staffed": 0.3,
    "state": "finished",
@@ -43,11 +43,11 @@
  ],
  "faults": [
   "fault line: the card join-observatory is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: 2 needs on no named file, in no module, unclaimed for 10 minutes, past the 10 of flow.card_minutes. Asked by lens, pulsar."
+  "fault line: 2 needs on no named file, in no module, unclaimed for 11 minutes, past the 10 of flow.card_minutes. Asked by lens, pulsar."
  ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 10.9
+  "oldest_minutes": 11.0
  },
  "open_unheld": [
   "join-observatory"
@@ -63,6 +63,6 @@
  "working": [
   "lens"
  ],
- "written": 1797112776.6,
- "written_at": "2026-12-12 21:59:36 UTC"
+ "written": 1797112784.9,
+ "written_at": "2026-12-12 21:59:44 UTC"
 }
