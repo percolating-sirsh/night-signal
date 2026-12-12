@@ -3,7 +3,7 @@
  "id": "confidence-units",
  "module": "observatory",
  "owner": "pulsar",
- "status": "doing",
+ "status": "done",
  "surface": [
   "observatory",
   "contracts"
