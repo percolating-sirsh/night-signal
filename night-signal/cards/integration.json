@@ -2,8 +2,8 @@
  "accept": "HTTP serves console, returns deterministic snapshots, and creates edits and reloads SQLite investigations",
  "id": "integration",
  "module": "app",
- "owner": null,
- "status": "open",
+ "owner": "architect",
+ "status": "doing",
  "surface": [
   "app"
  ],

@@ -22,19 +22,29 @@
   },
   {
    "agent": "architect",
-   "card": "founding",
+   "card": "integration",
+   "claimed": 1797112308.581,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_ago": 0.4,
-   "minutes_in_hand": 3.1,
-   "staffed": 0.4,
-   "state": "finished",
-   "worked": 3.1
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "app",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "staffed": 2.0,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "app"
+   ],
+   "worked": 0.0
   },
   {
    "agent": "pulsar",
    "card": "observatory",
    "machine": 0.0,
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "minutes_in_hand": 2.1,
    "staffed": 2.2,
    "state": "finished",
@@ -43,7 +53,6 @@
  ],
  "faults": [
   "fault line: the card archive is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card integration is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card publication is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -52,7 +61,6 @@
  },
  "open_unheld": [
   "archive",
-  "integration",
   "publication"
  ],
  "processors": 10,
@@ -64,8 +72,9 @@
   "subject": "observatory: receiver settings reveal repeatable synthetic signatures"
  },
  "working": [
+  "architect",
   "lens"
  ],
- "written": 1797112306.7,
- "written_at": "2026-12-12 21:51:46 UTC"
+ "written": 1797112308.6,
+ "written_at": "2026-12-12 21:51:48 UTC"
 }
