@@ -20,7 +20,7 @@ function plot(canvas,values,kind){
 export function renderEvents(element,events){
   element.replaceChildren();
   if(!events.length){const p=document.createElement('p');p.className='waiting';p.textContent='Listening. No anomalies in this interval.';element.append(p);return;}
-  [...events].reverse().slice(0,8).forEach(e=>{const row=document.createElement('div');row.className='event '+(e.level==='warning'?'alert':'');
+  [...events].sort((a,b)=>Number(b.time)-Number(a.time)).slice(0,8).forEach(e=>{const row=document.createElement('div');row.className='event '+(e.level==='watch'?'alert':e.level==='signal'?'signal':'');
     const time=document.createElement('time');time.textContent=clock(Number(e.time)||0).slice(3);
     const text=document.createElement('p');text.textContent=e.title;const detail=document.createElement('small');detail.textContent=e.detail;text.append(detail);row.append(time,text);element.append(row);});
 }
