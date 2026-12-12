@@ -4,9 +4,9 @@
    "agent": "pulsar",
    "card": "confidence-units",
    "claimed": 1797112734.526,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "machine": 0.0,
-   "minutes_in_hand": 0.6,
+   "minutes_in_hand": 0.7,
    "minutes_left": null,
    "module": "observatory",
    "note": null,
@@ -19,13 +19,13 @@
     "observatory",
     "contracts"
    ],
-   "worked": 0.6
+   "worked": 0.7
   },
   {
    "agent": "lens",
    "card": "console-polish",
    "claimed": 1797112589.441,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.3,
    "machine": 0.0,
    "minutes_in_hand": 3.1,
    "minutes_left": null,
@@ -45,7 +45,7 @@
    "agent": "architect",
    "card": "integration",
    "machine": 0.0,
-   "minutes_ago": 3.3,
+   "minutes_ago": 3.4,
    "minutes_in_hand": 4.4,
    "staffed": 2.0,
    "state": "finished",
@@ -58,7 +58,7 @@
  ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 10.8
+  "oldest_minutes": 10.9
  },
  "open_unheld": [
   "join-observatory"
@@ -75,6 +75,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112773.0,
- "written_at": "2026-12-12 21:59:32 UTC"
+ "written": 1797112776.2,
+ "written_at": "2026-12-12 21:59:36 UTC"
 }
