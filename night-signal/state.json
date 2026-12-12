@@ -44,16 +44,16 @@
    "agent": "pulsar",
    "card": "publication",
    "claimed": 1797112385.986,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": -0.0,
    "machine": 0.0,
    "minutes_in_hand": 0.0,
    "minutes_left": null,
    "module": "project",
    "note": null,
    "of": null,
-   "reason": null,
+   "reason": "its need on no named file is unanswered",
    "staffed": 3.2,
-   "state": "working",
+   "state": "blocked",
    "step": null,
    "surface": [
     "project"
@@ -63,7 +63,7 @@
  ],
  "faults": [],
  "needs_unclaimed": {
-  "count": 2,
+  "count": 3,
   "oldest_minutes": 4.4
  },
  "open_unheld": [],
@@ -77,9 +77,8 @@
  },
  "working": [
   "architect",
-  "lens",
-  "pulsar"
+  "lens"
  ],
- "written": 1797112386.0,
- "written_at": "2026-12-12 21:53:05 UTC"
+ "written": 1797112388.3,
+ "written_at": "2026-12-12 21:53:08 UTC"
 }
