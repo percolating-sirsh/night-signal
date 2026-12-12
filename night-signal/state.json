@@ -4,9 +4,9 @@
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
-   "last_sign_minutes_ago": 0.3,
+   "last_sign_minutes_ago": 0.6,
    "machine": 0.0,
-   "minutes_in_hand": 0.6,
+   "minutes_in_hand": 1.0,
    "minutes_left": null,
    "module": "console",
    "note": "Building the atlas and instrument layout against the agreed API",
@@ -18,15 +18,15 @@
    "surface": [
     "console"
    ],
-   "worked": 0.6
+   "worked": 1.0
   },
   {
    "agent": "architect",
    "card": "founding",
    "claimed": 1797112099.331,
-   "last_sign_minutes_ago": 1.0,
+   "last_sign_minutes_ago": 1.3,
    "machine": 0.0,
-   "minutes_in_hand": 1.0,
+   "minutes_in_hand": 1.3,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -40,20 +40,38 @@
     "contracts",
     "app"
    ],
-   "worked": 1.0
+   "worked": 1.3
+  },
+  {
+   "agent": "pulsar",
+   "card": "observatory",
+   "claimed": 1797112179.468,
+   "last_sign_minutes_ago": 0.0,
+   "machine": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "observatory",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "staffed": 2.2,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "observatory"
+   ],
+   "worked": 0.0
   }
  ],
  "faults": [
-  "fault line: the card archive is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card observatory is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card archive is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 0.6
+  "oldest_minutes": 1.0
  },
  "open_unheld": [
-  "archive",
-  "observatory"
+  "archive"
  ],
  "processors": 10,
  "project": "night-signal",
@@ -65,8 +83,9 @@
  },
  "working": [
   "architect",
-  "lens"
+  "lens",
+  "pulsar"
  ],
- "written": 1797112160.5,
- "written_at": "2026-12-12 21:49:20 UTC"
+ "written": 1797112179.5,
+ "written_at": "2026-12-12 21:49:39 UTC"
 }

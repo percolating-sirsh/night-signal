@@ -1,8 +1,8 @@
 {
  "id": "observatory",
  "module": "observatory",
- "owner": null,
- "status": "open",
+ "owner": "pulsar",
+ "status": "doing",
  "surface": [
   "observatory"
  ],
