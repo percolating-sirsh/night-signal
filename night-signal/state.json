@@ -24,7 +24,7 @@
    "agent": "pulsar",
    "card": "publication",
    "claimed": 1797112385.986,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
    "minutes_in_hand": 3.5,
    "minutes_left": null,
@@ -69,6 +69,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112594.9,
- "written_at": "2026-12-12 21:56:34 UTC"
+ "written": 1797112595.2,
+ "written_at": "2026-12-12 21:56:35 UTC"
 }
