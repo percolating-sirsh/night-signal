@@ -4,9 +4,9 @@
    "agent": "architect",
    "card": "integration",
    "claimed": 1797112308.581,
-   "last_sign_minutes_ago": 0.5,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 4.0,
+   "minutes_in_hand": 4.1,
    "minutes_left": null,
    "module": "app",
    "note": "HTTP roundtrip and validation proved; waiting on schematic arrow correction before clean-copy commit",
@@ -19,15 +19,15 @@
     "app",
     "server"
    ],
-   "worked": 4.0
+   "worked": 4.1
   },
   {
    "agent": "pulsar",
    "card": "publication",
    "claimed": 1797112385.986,
-   "last_sign_minutes_ago": -0.0,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 2.7,
+   "minutes_in_hand": 2.8,
    "minutes_left": null,
    "module": "project",
    "note": "Main-only verify+Pages workflow and static export ready; explicit HTTP transport module fixes ownership",
@@ -39,7 +39,7 @@
    "surface": [
     "project"
    ],
-   "worked": 2.7
+   "worked": 2.8
   },
   {
    "agent": "lens",
@@ -55,7 +55,7 @@
  "faults": [],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 7.1
+  "oldest_minutes": 7.2
  },
  "open_unheld": [],
  "processors": 10,
@@ -70,6 +70,6 @@
   "architect",
   "pulsar"
  ],
- "written": 1797112550.2,
- "written_at": "2026-12-12 21:55:50 UTC"
+ "written": 1797112551.7,
+ "written_at": "2026-12-12 21:55:51 UTC"
 }
