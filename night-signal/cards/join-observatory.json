@@ -1,10 +1,14 @@
 {
+ "extended": [
+  "project"
+ ],
  "id": "join-observatory",
  "module": "app",
  "owner": "architect",
  "status": "doing",
  "surface": [
-  "app"
+  "app",
+  "project"
  ],
  "title": "The app builds the users of a changed contract: observatory is used by app, server"
 }
