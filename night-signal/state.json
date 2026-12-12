@@ -4,9 +4,9 @@
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
-   "last_sign_minutes_ago": 0.8,
+   "last_sign_minutes_ago": 1.1,
    "machine": 0.0,
-   "minutes_in_hand": 1.2,
+   "minutes_in_hand": 1.5,
    "minutes_left": null,
    "module": "console",
    "note": "Building the atlas and instrument layout against the agreed API",
@@ -18,15 +18,15 @@
    "surface": [
     "console"
    ],
-   "worked": 1.2
+   "worked": 1.5
   },
   {
    "agent": "architect",
    "card": "founding",
    "claimed": 1797112099.331,
-   "last_sign_minutes_ago": 1.5,
+   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 1.5,
+   "minutes_in_hand": 1.8,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -40,15 +40,15 @@
     "contracts",
     "app"
    ],
-   "worked": 1.5
+   "worked": 1.8
   },
   {
    "agent": "pulsar",
    "card": "observatory",
    "claimed": 1797112179.468,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.5,
    "machine": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "observatory",
    "note": "Planning deterministic signal synthesis against forthcoming interface; no shared source edits",
@@ -60,7 +60,7 @@
    "surface": [
     "observatory"
    ],
-   "worked": 0.2
+   "worked": 0.5
   }
  ],
  "faults": [
@@ -68,7 +68,7 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 1.2
+  "oldest_minutes": 1.5
  },
  "open_unheld": [
   "archive",
@@ -88,6 +88,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112191.9,
- "written_at": "2026-12-12 21:49:51 UTC"
+ "written": 1797112209.7,
+ "written_at": "2026-12-12 21:50:09 UTC"
 }
