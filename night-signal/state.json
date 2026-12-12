@@ -4,9 +4,9 @@
    "agent": "lens",
    "card": "console",
    "claimed": 1797112122.076,
-   "last_sign_minutes_ago": 2.4,
+   "last_sign_minutes_ago": 2.5,
    "machine": 0.0,
-   "minutes_in_hand": 2.7,
+   "minutes_in_hand": 2.8,
    "minutes_left": null,
    "module": "console",
    "note": "Building the atlas and instrument layout against the agreed API",
@@ -18,7 +18,7 @@
    "surface": [
     "console"
    ],
-   "worked": 2.7
+   "worked": 2.8
   },
   {
    "agent": "pulsar",
@@ -26,15 +26,15 @@
    "claimed": 1797112179.468,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 1.8,
+   "minutes_in_hand": 1.9,
    "minutes_left": null,
    "module": "observatory",
-   "note": "Nine synthetic targets and repeatable receiver synthesis implemented in scratch",
+   "note": "Tuning and transient acceptance seen; committing repeatable receiver",
    "of": 4,
    "reason": null,
    "staffed": 2.2,
    "state": "working",
-   "step": 2,
+   "step": 3,
    "surface": [
     "observatory"
    ],
@@ -44,7 +44,7 @@
    "agent": "architect",
    "card": "founding",
    "machine": 0.0,
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "minutes_in_hand": 3.1,
    "staffed": 0.4,
    "state": "finished",
@@ -58,7 +58,7 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 2.7
+  "oldest_minutes": 2.8
  },
  "open_unheld": [
   "archive",
@@ -70,13 +70,13 @@
  "serves": 10,
  "trunk": {
   "build": null,
-  "commit": "95a88927e944603806e2eff2332f0ff7bf987a0d",
-  "subject": "contracts: Night Signal separates reproducible signals from durable investigations"
+  "commit": "4a1c46ee59b27b7f1877d6f7c42f982c6cda70f7",
+  "subject": "observatory: receiver settings reveal repeatable synthetic signatures"
  },
  "working": [
   "lens",
   "pulsar"
  ],
- "written": 1797112285.2,
- "written_at": "2026-12-12 21:51:25 UTC"
+ "written": 1797112290.8,
+ "written_at": "2026-12-12 21:51:30 UTC"
 }
