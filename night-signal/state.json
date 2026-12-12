@@ -6,7 +6,7 @@
    "claimed": 1797112814.016,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.5,
+   "minutes_in_hand": 0.6,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -35,7 +35,7 @@
    "agent": "pulsar",
    "card": "confidence-units",
    "machine": 0.0,
-   "minutes_ago": 1.1,
+   "minutes_ago": 1.2,
    "minutes_in_hand": 0.7,
    "staffed": 0.3,
    "state": "finished",
@@ -47,7 +47,7 @@
  ],
  "needs_unclaimed": {
   "count": 4,
-  "oldest_minutes": 12.0
+  "oldest_minutes": 12.1
  },
  "open_unheld": [],
  "processors": 10,
@@ -61,6 +61,6 @@
  "working": [
   "architect"
  ],
- "written": 1797112844.8,
- "written_at": "2026-12-12 22:00:44 UTC"
+ "written": 1797112847.2,
+ "written_at": "2026-12-12 22:00:47 UTC"
 }
