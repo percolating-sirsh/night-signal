@@ -6,7 +6,7 @@
    "claimed": 1797112930.911,
    "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
-   "minutes_in_hand": 0.9,
+   "minutes_in_hand": 1.0,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -18,7 +18,7 @@
    "surface": [
     "project"
    ],
-   "worked": 0.9
+   "worked": 1.0
   },
   {
    "agent": "lens",
@@ -42,7 +42,7 @@
   }
  ],
  "faults": [
-  "fault line: 2 needs on no named file, in no module, unclaimed for 14 minutes, past the 10 of flow.card_minutes. Asked by lens, pulsar."
+  "fault line: 3 needs on no named file, in no module, unclaimed for 14 minutes, past the 10 of flow.card_minutes. Asked by lens, pulsar."
  ],
  "needs_unclaimed": {
   "count": 3,
@@ -60,6 +60,6 @@
  "working": [
   "architect"
  ],
- "written": 1797112986.4,
- "written_at": "2026-12-12 22:03:06 UTC"
+ "written": 1797112989.1,
+ "written_at": "2026-12-12 22:03:09 UTC"
 }
