@@ -3,29 +3,18 @@
   {
    "agent": "architect",
    "card": "join-observatory",
-   "claimed": 1797112814.016,
-   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
+   "minutes_ago": 0.0,
    "minutes_in_hand": 0.6,
-   "minutes_left": null,
-   "module": "app",
-   "note": null,
-   "of": null,
-   "reason": null,
    "staffed": 0.7,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "app",
-    "project"
-   ],
-   "worked": 0.5
+   "state": "finished",
+   "worked": 0.6
   },
   {
    "agent": "lens",
    "card": "console-polish",
    "machine": 0.0,
-   "minutes_ago": 0.8,
+   "minutes_ago": 0.9,
    "minutes_in_hand": 3.4,
    "staffed": 0.4,
    "state": "finished",
@@ -58,9 +47,7 @@
   "commit": "9e50cad8af8f10e5e9ab854b215bc9816e4c9c96",
   "subject": "app: real telemetry crosses HTTP with confidence expressed as a percentage"
  },
- "working": [
-  "architect"
- ],
- "written": 1797112847.2,
+ "working": [],
+ "written": 1797112847.4,
  "written_at": "2026-12-12 22:00:47 UTC"
 }
