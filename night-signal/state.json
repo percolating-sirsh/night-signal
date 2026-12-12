@@ -3,21 +3,11 @@
   {
    "agent": "architect",
    "card": "handoff",
-   "claimed": 1797112930.911,
-   "last_sign_minutes_ago": 0.0,
    "machine": 0.0,
+   "minutes_ago": 0.0,
    "minutes_in_hand": 1.0,
-   "minutes_left": null,
-   "module": "project",
-   "note": null,
-   "of": null,
-   "reason": null,
    "staffed": 0.3,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "project"
-   ],
+   "state": "finished",
    "worked": 1.0
   },
   {
@@ -57,9 +47,7 @@
   "commit": "d266d64b40fba3def121568cd37b87787b09cff4",
   "subject": "project: operators can capture a stable observation and understand where it is stored"
  },
- "working": [
-  "architect"
- ],
- "written": 1797112989.1,
+ "working": [],
+ "written": 1797112989.3,
  "written_at": "2026-12-12 22:03:09 UTC"
 }
