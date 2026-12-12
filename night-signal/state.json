@@ -53,13 +53,16 @@
   }
  ],
  "faults": [
+  "fault line: the card join-observatory is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: 2 needs on no named file, in no module, unclaimed for 10 minutes, past the 10 of flow.card_minutes. Asked by lens, pulsar."
  ],
  "needs_unclaimed": {
   "count": 4,
   "oldest_minutes": 10.8
  },
- "open_unheld": [],
+ "open_unheld": [
+  "join-observatory"
+ ],
  "processors": 10,
  "project": "night-signal",
  "serves": 10,
@@ -72,6 +75,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112772.8,
+ "written": 1797112773.0,
  "written_at": "2026-12-12 21:59:32 UTC"
 }
