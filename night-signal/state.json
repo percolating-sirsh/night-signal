@@ -6,7 +6,7 @@
    "claimed": 1797112122.076,
    "last_sign_minutes_ago": 1.8,
    "machine": 0.0,
-   "minutes_in_hand": 2.1,
+   "minutes_in_hand": 2.2,
    "minutes_left": null,
    "module": "console",
    "note": "Building the atlas and instrument layout against the agreed API",
@@ -18,13 +18,13 @@
    "surface": [
     "console"
    ],
-   "worked": 2.1
+   "worked": 2.2
   },
   {
    "agent": "architect",
    "card": "founding",
    "claimed": 1797112099.331,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": -0.0,
    "machine": 0.0,
    "minutes_in_hand": 2.5,
    "minutes_left": null,
@@ -46,7 +46,7 @@
    "agent": "pulsar",
    "card": "observatory",
    "claimed": 1797112179.468,
-   "last_sign_minutes_ago": 1.1,
+   "last_sign_minutes_ago": 1.2,
    "machine": 0.0,
    "minutes_in_hand": 1.2,
    "minutes_left": null,
@@ -68,7 +68,7 @@
  ],
  "needs_unclaimed": {
   "count": 2,
-  "oldest_minutes": 2.1
+  "oldest_minutes": 2.2
  },
  "open_unheld": [
   "archive",
@@ -88,6 +88,6 @@
   "lens",
   "pulsar"
  ],
- "written": 1797112249.5,
- "written_at": "2026-12-12 21:50:49 UTC"
+ "written": 1797112251.9,
+ "written_at": "2026-12-12 21:50:51 UTC"
 }
